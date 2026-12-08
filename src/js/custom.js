@@ -54,13 +54,10 @@
     var closeTapMenus = function (e) {
         if (!e.matches) return;
         document.querySelectorAll('.dropdown.show').forEach(function (d) {
-            var t = d.querySelector('.dropdown-toggle');
-            var hadFocus = d.contains(document.activeElement) && document.activeElement !== t;
+            // Focus stays put: the desktop :focus-within rule keeps the menu visible
             d.classList.remove('show');
-            if (t) {
-                t.setAttribute('aria-expanded', 'false');
-                if (hadFocus) t.focus();
-            }
+            var t = d.querySelector('.dropdown-toggle');
+            if (t) t.setAttribute('aria-expanded', 'false');
         });
     };
     if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
@@ -158,11 +155,11 @@
     // Static hours stay in the markup as the fallback; refreshed every minute
     // and when the tab becomes visible so a long-open page never goes stale.
     var statusEls = document.querySelectorAll('[data-open-status]');
-    function updateOpenStatus() {
+    function updateOpenStatus(now) {
         try {
             var parts = new Intl.DateTimeFormat('en-US', {
                 timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', hour12: false
-            }).formatToParts(new Date());
+            }).formatToParts(new Date(now));
             var day = '', hour = 0;
             parts.forEach(function (p) {
                 if (p.type === 'weekday') day = p.value;
@@ -170,10 +167,10 @@
             });
             var openDay = day !== 'Sun';
             var msg;
-            if (openDay && hour >= 10 && hour < 17) msg = 'Open now until 5 PM';
-            else if (openDay && hour < 10) msg = 'Closed now, opens today at 10 AM';
-            else if (day === 'Sat' || day === 'Sun') msg = 'Closed now, opens Monday at 10 AM';
-            else msg = 'Closed now, opens tomorrow at 10 AM';
+            if (openDay && hour >= 10 && hour < 17) msg = 'Open until 5 PM';
+            else if (openDay && hour < 10) msg = 'Opens 10 AM today';
+            else if (day === 'Sat' || day === 'Sun') msg = 'Opens Mon 10 AM';
+            else msg = 'Opens 10 AM tomorrow';
             statusEls.forEach(function (el) { el.textContent = msg; });
         } catch (e) { /* keep the static hours */ }
     }
@@ -183,8 +180,9 @@
         var statusTimer;
         var scheduleStatus = function () {
             clearTimeout(statusTimer);
-            updateOpenStatus();
-            statusTimer = setTimeout(scheduleStatus, 60000 - (Date.now() % 60000) + 50);
+            var now = Date.now();
+            updateOpenStatus(now);
+            statusTimer = setTimeout(scheduleStatus, 60000 - (now % 60000) + 50);
         };
         scheduleStatus();
         document.addEventListener('visibilitychange', function () {
