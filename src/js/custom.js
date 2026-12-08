@@ -90,6 +90,7 @@
         while (heading.firstChild) btn.appendChild(heading.firstChild);
         heading.appendChild(btn);
         accButtons.push(btn);
+        if (title.parentElement) title.parentElement.classList.add('accordion--js');
         setAcc(btn, false);
         btn.addEventListener('click', function () {
             var open = btn.getAttribute('aria-expanded') !== 'true';

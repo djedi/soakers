@@ -95,11 +95,6 @@
 	},
 
 	{
-   "title":"Hot Tub FAQs for&nbsp;Utah&nbsp;Buyers",
-   "slug":"hot-tub-faqs-for-utah-buyers"
-	},
-
-	{
    "title":"Hot Tub Financing&nbsp;in&nbsp;Utah",
    "slug":"hot-tub-financing-in-utah"
 	},
@@ -115,23 +110,8 @@
 	},
 
 	{
-   "title":"Hot Tub&nbsp;Hydrotherapy&nbsp;Jets",
-   "slug":"hot-tub-hydrotherapy-jets"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;LED&nbsp;Lighting",
-   "slug":"hot-tub-led-lighting"
-	},
-
-	{
    "title":"Hot Tub Service Areas Around Salt&nbsp;Lake&nbsp;City",
    "slug":"hot-tub-service-areas-around-salt-lake-city"
-	},
-
-	{
-   "title":"Hot Tub Repair & Service in Salt&nbsp;Lake&nbsp;City",
-   "slug":"hot-tub-repair-and-service-in-salt-lake-city"
 	},
 
 	{
@@ -190,11 +170,6 @@
 	},
 
 	{
-   "title":"Hot Tub Steps: Safety&nbsp;&&nbsp;Style",
-   "slug":"hot-tub-steps-safety-and-style"
-	},
-
-	{
    "title":"Hot Tub&nbsp;Stereo&nbsp;Systems",
    "slug":"hot-tub-stereo-systems"
 	},
@@ -207,5 +182,30 @@
 	{
    "title":"Terms&nbsp;and&nbsp;Conditions",
    "slug":"terms-and-conditions"
+	},
+
+	{
+   "title":"Hot Tub FAQs for&nbsp;Utah&nbsp;Buyers",
+   "slug":"hot-tub-faqs-for-utah-buyers"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;Hydrotherapy&nbsp;Jets",
+   "slug":"hot-tub-hydrotherapy-jets"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;LED&nbsp;Lighting",
+   "slug":"hot-tub-led-lighting"
+	},
+
+	{
+   "title":"Hot Tub Repair & Service in Salt&nbsp;Lake&nbsp;City",
+   "slug":"hot-tub-repair-and-service-in-salt-lake-city"
+	},
+
+	{
+   "title":"Hot Tub Steps: Safety&nbsp;&&nbsp;Style",
+   "slug":"hot-tub-steps-safety-and-style"
 	}
 ]

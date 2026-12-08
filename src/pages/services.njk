@@ -1,4 +1,5 @@
 ---
+serviceFaqs: [{"q": "Do you service hot tubs you didn't sell?", "a": "Yes! We service all brands, not just the ones we sell. Whether you bought your hot tub from another dealer, a big-box store, or found it used, bring it to us. We handle repairs, maintenance, parts, and water care for any hot tub."}, {"q": "How much does a hot tub repair cost?", "a": "Repair costs vary depending on the issue. Simple fixes like replacing a filter or adjusting settings are quick and affordable. More involved repairs (pumps, heaters, circuit boards) depend on parts and labor. We'll always give you an honest quote before starting any work, so there are no surprises."}, {"q": "Do you offer financing?", "a": "Yes! We offer financing through Mountain America Credit Union with affordable monthly payments. You can apply in-store or online. It's straightforward, with no hidden fees or gotchas."}, {"q": "How long does delivery and installation take?", "a": "Most deliveries can be scheduled within a few days of purchase. Installation typically takes a couple of hours, and Harvey handles it personally. You'll need a level pad (concrete or gravel), access to a dedicated electrical circuit, and a garden hose to fill it up."}, {"q": "How often should I service my hot tub?", "a": "We recommend testing your water weekly, changing filters every 3–6 months, and doing a full drain-and-clean every 3–4 months. If you're unsure about your water chemistry, bring in a sample anytime and we'll test it for free and tell you exactly what to add."}, {"q": "Can I see hot tubs in person before buying?", "a": "Absolutely! Our Midvale showroom has models on display from all the brands we carry. Come sit in them, compare jet layouts and seating configurations, and ask all the questions you want. We're open Monday through Saturday, 10 AM to 5 PM."}, {"q": "Do you remove old hot tubs?", "a": "We can help coordinate removal of your old hot tub when you're purchasing a new one from us. Give us a call to discuss the specifics; every situation is a little different depending on access and size."}, {"q": "What electrical requirements do hot tubs need?", "a": "Most full-size hot tubs require a dedicated 240V/50-amp circuit installed by a licensed electrician. Some smaller models (like the Nordic ALL-IN-110V series) plug into a standard 110V outlet. We'll let you know exactly what your chosen model needs before you buy."}, {"q": "How much does a hot tub cost to run monthly?", "a": "In Utah, most modern hot tubs cost between $20–$50 per month in electricity, depending on the model, insulation quality, and how often you use it. Newer models with full-foam insulation and efficient pumps are on the lower end. A good cover makes a big difference too."}, {"q": "Can I use a hot tub in winter in Utah?", "a": "Absolutely. Winter is actually the most popular time to use a hot tub in Utah! All the brands we carry are built for cold climates with proper insulation. Just make sure you have a good cover, keep your water chemistry balanced, and never let the tub sit empty in freezing temps."}]
 title: "Hot Tub Repair & Service in Salt Lake City"
 description: "Hot tub repair, maintenance, sales, delivery, and installation in Salt Lake City, Sandy, and Midvale. We service all brands. Call 801-838-7727."
 layout: base.njk
@@ -206,76 +207,14 @@ permalink: /services/
     </div>
     <div class="row justify-content-center">
       <div class="col-lg-8">
+        {%- for f in serviceFaqs %}
         <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">Do you service hot tubs you didn't sell?</h3></div>
+          <div class="accordion-title"><h3 class="accordion-title__heading">{{ f.q }}</h3></div>
           <div class="accordion-content">
-            <p>Yes! We service all brands, not just the ones we sell. Whether you bought your hot tub from another dealer, a big-box store, or found it used, bring it to us. We handle repairs, maintenance, parts, and water care for any hot tub.</p>
+            <p>{{ f.a | safe }}</p>
           </div>
         </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">How much does a hot tub repair cost?</h3></div>
-          <div class="accordion-content">
-            <p>Repair costs vary depending on the issue. Simple fixes like replacing a filter or adjusting settings are quick and affordable. More involved repairs (pumps, heaters, circuit boards) depend on parts and labor. We'll always give you an honest quote before starting any work, so there are no surprises.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">Do you offer financing?</h3></div>
-          <div class="accordion-content">
-            <p>Yes! We offer financing through Mountain America Credit Union with affordable monthly payments. You can apply in-store or online. It's straightforward, with no hidden fees or gotchas.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">How long does delivery and installation take?</h3></div>
-          <div class="accordion-content">
-            <p>Most deliveries can be scheduled within a few days of purchase. Installation typically takes a couple of hours, and Harvey handles it personally. You'll need a level pad (concrete or gravel), access to a dedicated electrical circuit, and a garden hose to fill it up.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">How often should I service my hot tub?</h3></div>
-          <div class="accordion-content">
-            <p>We recommend testing your water weekly, changing filters every 3–6 months, and doing a full drain-and-clean every 3–4 months. If you're unsure about your water chemistry, bring in a sample anytime and we'll test it for free and tell you exactly what to add.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">Can I see hot tubs in person before buying?</h3></div>
-          <div class="accordion-content">
-            <p>Absolutely! Our Midvale showroom has models on display from all the brands we carry. Come sit in them, compare jet layouts and seating configurations, and ask all the questions you want. We're open Monday through Saturday, 10 AM to 5 PM.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">Do you remove old hot tubs?</h3></div>
-          <div class="accordion-content">
-            <p>We can help coordinate removal of your old hot tub when you're purchasing a new one from us. Give us a call to discuss the specifics; every situation is a little different depending on access and size.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">What electrical requirements do hot tubs need?</h3></div>
-          <div class="accordion-content">
-            <p>Most full-size hot tubs require a dedicated 240V/50-amp circuit installed by a licensed electrician. Some smaller models (like the Nordic ALL-IN-110V series) plug into a standard 110V outlet. We'll let you know exactly what your chosen model needs before you buy.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">How much does a hot tub cost to run monthly?</h3></div>
-          <div class="accordion-content">
-            <p>In Utah, most modern hot tubs cost between $20–$50 per month in electricity, depending on the model, insulation quality, and how often you use it. Newer models with full-foam insulation and efficient pumps are on the lower end. A good cover makes a big difference too.</p>
-          </div>
-        </div>
-
-        <div class="accordion">
-          <div class="accordion-title"><h3 class="accordion-title__heading">Can I use a hot tub in winter in Utah?</h3></div>
-          <div class="accordion-content">
-            <p>Absolutely. Winter is actually the most popular time to use a hot tub in Utah! All the brands we carry are built for cold climates with proper insulation. Just make sure you have a good cover, keep your water chemistry balanced, and never let the tub sit empty in freezing temps.</p>
-          </div>
-        </div>
-      </div>
+        {%- endfor %}
     </div>
   </div>
 </section>
@@ -322,92 +261,19 @@ permalink: /services/
 }
 </script>
 
-<!-- FAQPage JSON-LD (kept word-for-word in sync with the visible FAQ above) -->
+<!-- FAQPage JSON-LD: rendered from the same serviceFaqs list as the visible FAQ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {%- for f in serviceFaqs %}
     {
       "@type": "Question",
-      "name": "Do you service hot tubs you didn't sell?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes! We service all brands, not just the ones we sell. Whether you bought your hot tub from another dealer, a big-box store, or found it used, bring it to us. We handle repairs, maintenance, parts, and water care for any hot tub."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a hot tub repair cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Repair costs vary depending on the issue. Simple fixes like replacing a filter or adjusting settings are quick and affordable. More involved repairs (pumps, heaters, circuit boards) depend on parts and labor. We'll always give you an honest quote before starting any work, so there are no surprises."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you offer financing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes! We offer financing through Mountain America Credit Union with affordable monthly payments. You can apply in-store or online. It's straightforward, with no hidden fees or gotchas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does delivery and installation take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most deliveries can be scheduled within a few days of purchase. Installation typically takes a couple of hours, and Harvey handles it personally. You'll need a level pad (concrete or gravel), access to a dedicated electrical circuit, and a garden hose to fill it up."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How often should I service my hot tub?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We recommend testing your water weekly, changing filters every 3–6 months, and doing a full drain-and-clean every 3–4 months. If you're unsure about your water chemistry, bring in a sample anytime and we'll test it for free and tell you exactly what to add."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I see hot tubs in person before buying?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely! Our Midvale showroom has models on display from all the brands we carry. Come sit in them, compare jet layouts and seating configurations, and ask all the questions you want. We're open Monday through Saturday, 10 AM to 5 PM."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you remove old hot tubs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We can help coordinate removal of your old hot tub when you're purchasing a new one from us. Give us a call to discuss the specifics; every situation is a little different depending on access and size."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What electrical requirements do hot tubs need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most full-size hot tubs require a dedicated 240V/50-amp circuit installed by a licensed electrician. Some smaller models (like the Nordic ALL-IN-110V series) plug into a standard 110V outlet. We'll let you know exactly what your chosen model needs before you buy."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a hot tub cost to run monthly?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In Utah, most modern hot tubs cost between $20–$50 per month in electricity, depending on the model, insulation quality, and how often you use it. Newer models with full-foam insulation and efficient pumps are on the lower end. A good cover makes a big difference too."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use a hot tub in winter in Utah?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. Winter is actually the most popular time to use a hot tub in Utah! All the brands we carry are built for cold climates with proper insulation. Just make sure you have a good cover, keep your water chemistry balanced, and never let the tub sit empty in freezing temps."
-      }
-    }
+      "name": {{ f.q | striptags | tojson | safe }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | striptags | tojson | safe }} }
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
   ]
 }
 </script>

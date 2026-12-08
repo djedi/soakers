@@ -1505,6 +1505,10 @@ blockquote {
     justify-content: space-between;
     margin: 0;
     padding: 1rem 1.25rem;
+  }
+
+  /* Disclosure affordances only once custom.js has wired up the button */
+  &.accordion--js .accordion-title {
     transition: background-color 0.2s ease;
     cursor: pointer;
     user-select: none;
