@@ -162,7 +162,11 @@
     }
     if (statusEls.length && window.Intl) {
         updateOpenStatus();
-        setInterval(updateOpenStatus, 60000);
+        // Align refreshes to the top of each minute so open/close flips on time
+        setTimeout(function () {
+            updateOpenStatus();
+            setInterval(updateOpenStatus, 60000);
+        }, 60000 - (Date.now() % 60000) + 50);
         document.addEventListener('visibilitychange', function () {
             if (!document.hidden) updateOpenStatus();
         });

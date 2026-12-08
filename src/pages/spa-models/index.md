@@ -106,6 +106,7 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
           Two things narrow the choice fastest: how many people will soak, and what electrical service you have or are willing to add.
           Plug-and-play spas use a standard outlet. Full-size spas need a dedicated 240V circuit but heat much faster in a Utah winter.
         </p>
+        <div class="table-scroll" role="region" aria-label="Spa line comparison table" tabindex="0">
         <table>
           <thead>
             <tr><th>Line</th><th>Maker</th><th>Seats</th><th>Electrical</th><th>110V option?</th><th>Best for</th></tr>
@@ -123,6 +124,7 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
             <tr><td><a href="/spa-models/nordic-all-in-110v/">Nordic ALL-IN-110V</a></td><td>Nordic</td><td>2–6</td><td>110V plug-and-play</td><td>Yes</td><td>No electrical work, with Nordic Wrap and ozone standard</td></tr>
           </tbody>
         </table>
+        </div>
         <p>
           Go deeper with our guides: <a href="/guides/hot-tub-brands-compared/">Artesian, Nordic &amp; TidalFit compared</a>,
           <a href="/guides/110v-vs-240v-hot-tubs/">110V vs 240V hot tubs</a>, and

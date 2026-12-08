@@ -1018,7 +1018,8 @@ main .steps li.steps__item {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
-    object-fit: cover;
+    background-color: var(--soakers-white);
+    object-fit: contain;
   }
 
   &:hover,
@@ -1032,6 +1033,7 @@ main .steps li.steps__item {
 
 /* Keep the bottom of the Pelican Bay shell in frame */
 .line-card .line-card__img--low {
+  object-fit: cover;
   object-position: 50% 80%;
 }
 
@@ -2178,6 +2180,23 @@ blockquote {
 
   th {
     background: #f1f5f9;
+    color: var(--soakers-ink);
+  }
+}
+
+/* Wide tables scroll inside their own box on small screens */
+.table-scroll {
+  margin: 20px 0;
+  overflow-x: auto;
+
+  table {
+    min-width: 40rem;
+    margin: 0;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--soakers-blue);
+    outline-offset: 2px;
   }
 }
 
