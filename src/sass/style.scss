@@ -576,6 +576,11 @@ img {
   border-top-color: var(--soakers-ink);
 }
 
+/* Tap-opened menus (custom.js toggles .show on the parent .dropdown) */
+.dropdown.show > .dropdown-menu {
+  display: block;
+}
+
 @media (hover: hover) and (width >= 992px) {
   .dropdown:hover > .dropdown-menu {
     display: block;
@@ -1025,6 +1030,11 @@ main .steps li.steps__item {
   }
 }
 
+/* Keep the bottom of the Pelican Bay shell in frame */
+.line-card .line-card__img--low {
+  object-position: 50% 80%;
+}
+
 .line-card__body {
   display: flex;
   flex-direction: column;
@@ -1079,8 +1089,9 @@ main .steps li.steps__item {
   }
 
   a {
-    display: inline-block;
-    padding: 0.5rem 0;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
     color: var(--soakers-blue-dark);
     font-family: var(--soakers-font-display);
     font-weight: bold;
@@ -1096,6 +1107,11 @@ main .steps li.steps__item {
   margin: 2.5rem 0 0;
   color: var(--soakers-muted);
   text-align: center;
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
 }
 
 /* Bento gallery */
@@ -2062,10 +2078,16 @@ blockquote {
   .brand-chip,
   .category-card,
   .category-card img,
+  .line-card,
   .feature-card,
   .card,
   .gallery-view img {
     transition: none;
+  }
+
+  .line-card:hover,
+  .line-card:focus {
+    transform: none;
   }
 }
 

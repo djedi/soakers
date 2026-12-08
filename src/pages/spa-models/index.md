@@ -29,7 +29,7 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
         </div>
       </a>
       <a href="/spa-models/artesian-elite/" class="line-card">
-        {% image "/img/spa-models/artesian-elite/Artesian-Elite_Pelican-Bay_Model-Page.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img" %}
+        {% image "/img/spa-models/artesian-elite/Artesian-Elite_Pelican-Bay_Model-Page.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img line-card__img--low" %}
         <div class="line-card__body">
           <h3 class="line-card__title">Artesian Elite</h3>
           <span class="line-card__text">Luxury hydrotherapy spas with the patented DIRECTFLOW Personal Control system.</span>
