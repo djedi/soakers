@@ -49,6 +49,19 @@
         });
     });
 
+    // Entering desktop hover mode: drop any tap-opened menu state
+    var hoverMq = window.matchMedia('(hover: hover) and (min-width: 992px)');
+    var closeTapMenus = function (e) {
+        if (!e.matches) return;
+        document.querySelectorAll('.dropdown.show').forEach(function (d) {
+            d.classList.remove('show');
+            var t = d.querySelector('.dropdown-toggle');
+            if (t) t.setAttribute('aria-expanded', 'false');
+        });
+    };
+    if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
+    else if (hoverMq.addListener) hoverMq.addListener(closeTapMenus);
+
     // --- Accordions (FAQ) ---
     document.querySelectorAll('.accordion-title').forEach(function (title) {
         title.addEventListener('click', function () {
@@ -161,14 +174,17 @@
         } catch (e) { /* keep the static hours */ }
     }
     if (statusEls.length && window.Intl) {
-        updateOpenStatus();
-        // Align refreshes to the top of each minute so open/close flips on time
-        setTimeout(function () {
+        // Re-check just after each wall-clock minute; the delay is recomputed
+        // every time so a throttled or late timer never drifts off schedule.
+        var statusTimer;
+        var scheduleStatus = function () {
+            clearTimeout(statusTimer);
             updateOpenStatus();
-            setInterval(updateOpenStatus, 60000);
-        }, 60000 - (Date.now() % 60000) + 50);
+            statusTimer = setTimeout(scheduleStatus, 60000 - (Date.now() % 60000) + 50);
+        };
+        scheduleStatus();
         document.addEventListener('visibilitychange', function () {
-            if (!document.hidden) updateOpenStatus();
+            if (!document.hidden) scheduleStatus();
         });
     }
 
