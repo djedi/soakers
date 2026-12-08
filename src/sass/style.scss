@@ -825,14 +825,13 @@ img {
 }
 
 /* Product shots on white: show the whole spa instead of cropping */
-.category-card--product img {
-  object-fit: cover;
-  transform: scale(1.35);
-}
 
+/* Product shot on white: trim the empty margin without cutting off the tub */
+.category-card--product img,
 .category-card--product:hover img,
 .category-card--product:focus img {
-  transform: scale(1.4);
+  object-fit: cover;
+  transform: scale(1.12);
 }
 
 .category-card__body {
@@ -2022,6 +2021,11 @@ blockquote {
 @media (width <= 767.98px) {
   .topbar__item--address {
     display: none;
+  }
+
+  /* Leave room so the floating buttons never cover the legal links */
+  .footer__bottom {
+    padding-bottom: 5.5rem;
   }
 
   /* Keep the back-to-top button clear of the floating call button */
