@@ -23,54 +23,49 @@
         });
     }
 
-    // --- Dropdown menus (click toggle on mobile; hover handled in CSS) ---
-    document.querySelectorAll('.dropdown > .dropdown-toggle').forEach(function (toggle) {
-        toggle.addEventListener('click', function (e) {
-            var dropdown = toggle.parentElement;
-            var menu = dropdown.querySelector('.dropdown-menu');
-            if (!menu) return;
-            // Only toggle via click when the CSS hover-open can't apply (touch/small screens)
-            var hoverAvailable = window.matchMedia('(hover: hover) and (min-width: 992px)').matches;
-            if (hoverAvailable) {
-                // Let the link navigate normally on desktop
-                return;
-            }
-            e.preventDefault();
-            var open = dropdown.classList.contains('show');
-            document.querySelectorAll('.dropdown.show').forEach(function (d) {
-                d.classList.remove('show');
-                var t = d.querySelector('.dropdown-toggle');
-                if (t) t.setAttribute('aria-expanded', 'false');
-            });
-            if (!open) {
-                dropdown.classList.add('show');
-                toggle.setAttribute('aria-expanded', 'true');
-            }
-        });
-    });
-
-    // Entering desktop hover mode: drop any tap-opened menu state
-    var hoverMq = window.matchMedia('(hover: hover) and (min-width: 992px)');
-    var closeTapMenus = function (e) {
-        if (!e.matches) return;
-        document.querySelectorAll('.dropdown.show').forEach(function (d) {
-            // Leave a menu open while focus is inside it; focusout closes it later
-            if (d.contains(document.activeElement)) return;
-            closeMenu(d);
-        });
-    };
+    // --- Dropdown menus ---
+    // Top-level items with a submenu open/close it on click at every screen
+    // size (hover also previews it on desktop). Each submenu lists its
+    // overview page, so the parent never needs to navigate.
+    var dropdowns = document.querySelectorAll('.dropdown');
+    var desktopNav = window.matchMedia('(min-width: 992px)');
     function closeMenu(d) {
         d.classList.remove('show');
         var t = d.querySelector('.dropdown-toggle');
         if (t) t.setAttribute('aria-expanded', 'false');
     }
-    document.querySelectorAll('.dropdown').forEach(function (d) {
-        d.addEventListener('focusout', function (e) {
-            if (hoverMq.matches && d.classList.contains('show') && !d.contains(e.relatedTarget)) closeMenu(d);
+    function closeAllMenus(except) {
+        dropdowns.forEach(function (d) { if (d !== except) closeMenu(d); });
+    }
+    dropdowns.forEach(function (dropdown) {
+        var toggle = dropdown.querySelector('.dropdown-toggle');
+        if (!toggle || !dropdown.querySelector('.dropdown-menu')) return;
+        toggle.addEventListener('click', function (e) {
+            e.preventDefault();
+            var open = dropdown.classList.contains('show');
+            closeAllMenus(dropdown);
+            dropdown.classList.toggle('show', !open);
+            toggle.setAttribute('aria-expanded', String(!open));
+        });
+        // Desktop menus overlay the page, so close one when focus tabs away.
+        // In the stacked mobile menu that would shift items mid-tap, so the
+        // click handler closes the other menus there instead.
+        dropdown.addEventListener('focusout', function (e) {
+            if (!desktopNav.matches) return;
+            if (!dropdown.contains(e.relatedTarget)) closeMenu(dropdown);
         });
     });
-    if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
-    else if (hoverMq.addListener) hoverMq.addListener(closeTapMenus);
+    document.addEventListener('click', function (e) {
+        if (!e.target.closest('.dropdown')) closeAllMenus();
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        var open = document.querySelector('.dropdown.show');
+        if (!open) return;
+        closeMenu(open);
+        var t = open.querySelector('.dropdown-toggle');
+        if (t) t.focus();
+    });
 
     // --- Accordions (FAQ) ---
     document.querySelectorAll('.accordion-title').forEach(function (title) {

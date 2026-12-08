@@ -5,6 +5,7 @@ module.exports = {
 			name: "Spa Models",
 			href: "/spa-models/",
 			pages: [
+				{ name: "All Spa Models", href: "/spa-models/" },
 				{
 					name: "Island Spas",
 					href: "/spa-models/island-spas/",
