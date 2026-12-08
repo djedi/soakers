@@ -1269,7 +1269,7 @@ main .steps li.steps__item {
 }
 
 .review-card .review-card__stars {
-  color: var(--soakers-gold);
+  color: #a87700; /* darker gold: 3.9:1 on white for non-text contrast */
   letter-spacing: 1px;
 }
 
