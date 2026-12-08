@@ -157,10 +157,14 @@ img {
   font-weight: bold;
   z-index: 2000;
 
+  &:hover,
   &:focus {
-    top: 16px;
     color: var(--soakers-white);
     text-decoration: none;
+  }
+
+  &:focus {
+    top: 16px;
   }
 }
 
@@ -1475,8 +1479,8 @@ table {
 blockquote {
   margin: 1.5rem 0;
   padding: 1.25rem 1.5rem;
-  border-left: 4px solid var(--soakers-blue);
-  border-radius: 0 var(--soakers-radius-sm) var(--soakers-radius-sm) 0;
+  border: 1px solid var(--soakers-line);
+  border-radius: var(--soakers-radius-sm);
   background-color: var(--soakers-cream);
   color: var(--soakers-ink);
 
@@ -2102,6 +2106,108 @@ blockquote {
 }
 
 /* ==============================================
+   Content pages (features, accessories, models)
+   Shared classes that replaced per-page inline styles.
+   ============================================== */
+.content-accent {
+  color: var(--soakers-blue-dark);
+}
+
+.content-section--muted {
+  background-color: var(--soakers-cream);
+}
+
+.content-intro {
+  max-width: 44rem;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.content-intro--muted {
+  color: var(--soakers-muted);
+}
+
+.content-text {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.content-text--lg {
+  font-size: 1.125rem;
+}
+
+.content-small {
+  font-size: 0.9375rem;
+}
+
+.content-note {
+  margin-bottom: 0.625rem;
+  color: var(--soakers-muted);
+  font-size: 0.875rem;
+}
+
+.content-link {
+  font-family: var(--soakers-font-display);
+  font-weight: bold;
+}
+
+.content-icon {
+  margin-bottom: 1rem;
+  color: var(--soakers-blue);
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.content-icon--side {
+  min-width: 2.5rem;
+  margin-right: 1.25rem;
+  margin-bottom: 0;
+  font-size: 2rem;
+}
+
+.content-card-title {
+  margin-bottom: 0.625rem;
+  font-size: 1.25rem;
+}
+
+.content-card-text {
+  color: var(--soakers-body);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.content-cta__title {
+  margin-bottom: 1rem;
+  color: var(--soakers-white);
+}
+
+.content-cta__text {
+  max-width: 36rem;
+  margin: 0 auto 1.5rem;
+  color: var(--soakers-white);
+  font-size: 1.125rem;
+}
+
+.content-cta__btn {
+  margin: 0.3125rem;
+}
+
+.content-cta__link {
+  color: var(--soakers-white);
+  text-decoration: underline;
+
+  &:hover,
+  &:focus {
+    color: var(--soakers-white);
+  }
+}
+
+.accordion-title__heading {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+/* ==============================================
    Quote / service request form (contact page)
    ============================================== */
 .quote-form {
@@ -2154,7 +2260,7 @@ blockquote {
 // Guides, service-area pages and page FAQs
 .guide-meta {
   margin-bottom: 25px;
-  color: #777;
+  color: var(--soakers-muted);
   font-size: 0.875rem;
 }
 
@@ -2254,6 +2360,10 @@ blockquote {
 
   h2,
   h3 {
-    font-size: 1.25rem;
+    font-size: 1.375rem;
+  }
+
+  p {
+    font-size: 1rem;
   }
 }

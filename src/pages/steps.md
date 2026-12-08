@@ -23,46 +23,46 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
-        <p style="font-size: 18px; line-height: 1.8;">
+        <p class="content-text content-text--lg">
           All optional step accessories are made of a durable, synthetic material that can withstand the harshest weather conditions, including snow, humidity, rain, sleet, and heat.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/steps/steps-hero.jpg" alt="Hot tub with steps" class="img-fluid rounded shadow" width="7247" height="4998" />
+        {% image "/img/steps/steps-hero.jpg", "Hot tub with steps", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
 </section>
 
 <!-- Monarch Elite Steps -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="text-center mb-50">
       <h2>Monarch Elite Steps</h2>
-      <p style="font-size: 14px; color: #888;">Optional for Artesian Elite</p>
+      <p class="content-note">Optional for Artesian Elite</p>
     </div>
     <div class="row text-center">
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          <img src="/img/steps/monarch-mocha.jpg" alt="Monarch Elite Steps in Mocha" class="card-img-top" width="3428" height="2085" />
+          {% image "/img/steps/monarch-mocha.jpg", "Monarch Elite Steps in Mocha", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
-            <h4 style="color: #1168b7;">Mocha</h4>
+            <h3 class="content-accent">Mocha</h3>
           </div>
         </div>
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          <img src="/img/steps/monarch-smoke.jpg" alt="Monarch Elite Steps in Smoke" class="card-img-top" width="500" height="304" />
+          {% image "/img/steps/monarch-smoke.jpg", "Monarch Elite Steps in Smoke", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
-            <h4 style="color: #1168b7;">Smoke</h4>
+            <h3 class="content-accent">Smoke</h3>
           </div>
         </div>
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          <img src="/img/steps/monarch-noir.jpg" alt="Monarch Elite Steps in Noir" class="card-img-top" width="3428" height="2085" />
+          {% image "/img/steps/monarch-noir.jpg", "Monarch Elite Steps in Noir", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
-            <h4 style="color: #1168b7;">Noir</h4>
+            <h3 class="content-accent">Noir</h3>
           </div>
         </div>
       </div>
@@ -75,14 +75,14 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/steps/modular-black.png" alt="Modular Step in Black" class="img-fluid rounded shadow" width="668" height="460" />
-        <h4 style="color: #1168b7; margin-top: 15px;">Modular Step</h4>
-        <p style="font-size: 14px; color: #888;">Available for all lines &middot; Black</p>
+        {% image "/img/steps/modular-black.png", "Modular Step in Black", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        <h3 class="content-accent mt-3">Modular Step</h3>
+        <p class="content-note">Available for all lines &middot; Black</p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/steps/5-steps.jpg" alt="5-Steps for TidalFit" class="img-fluid rounded shadow" width="300" height="300" />
-        <h4 style="color: #1168b7; margin-top: 15px;">5-Steps</h4>
-        <p style="font-size: 14px; color: #888;">Available for TidalFit &middot; Black</p>
+        {% image "/img/steps/5-steps.jpg", "5-Steps for TidalFit", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        <h3 class="content-accent mt-3">5-Steps</h3>
+        <p class="content-note">Available for TidalFit &middot; Black</p>
       </div>
     </div>
   </div>
@@ -117,15 +117,15 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
 <!-- CTA / Link to Artesian -->
 <section class="site-cta">
   <div class="container text-center">
-    <h2 style="color: white; margin-bottom: 15px;">Explore All Step Options</h2>
-    <p style="font-size: 18px; max-width: 600px; margin: 0 auto 25px; color: rgba(255,255,255,0.9);">
+    <h2 class="content-cta__title">Explore All Step Options</h2>
+    <p class="content-cta__text">
       Learn more about all available step accessories from Artesian Spas.
     </p>
     <div>
-      <a href="https://artesianspas.com/features-and-accessories/steps/" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: white; color: #1168b7; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent content-cta__btn" href="https://artesianspas.com/features-and-accessories/steps/" target="_blank" rel="noopener noreferrer">
         View on Artesian Spas <i class="fas fa-external-link-alt"></i>
       </a>
-      <a href="/contact/" style="display: inline-block; border: 2px solid white; background: transparent; color: white; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent-ghost content-cta__btn" href="/contact/">
         Visit Our Showroom
       </a>
     </div>

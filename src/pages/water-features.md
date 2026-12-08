@@ -21,31 +21,31 @@ permalink: /water-features/
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
-        <p style="font-size: 18px; line-height: 1.8;">
+        <p class="content-text content-text--lg">
           Listen to the soothing sound of falling water while you sit back enjoying a powerful massage. Water can enhance the power of meditation and relaxation. Water meditation can help cleanse your mind and reduce stress on your body. It encourages a sense of weightlessness and comfort. Invest in the right hot tub water features for you and your family.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/water-features/water-features-hero.png" alt="Water Features" class="img-fluid rounded shadow" width="2039" height="1359" />
+        {% image "/img/water-features/water-features-hero.png", "Water Features", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
 </section>
 
 <!-- PillowFall -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/water-features/pillowfall.webp" alt="PillowFall Water Feature" class="img-fluid rounded shadow" width="1450" height="967" />
+        {% image "/img/water-features/pillowfall.webp", "PillowFall Water Feature", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>PillowFall</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard and optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard and optional on select spa lines</p>
+        <p class="content-text">
           Pillowfalls provide a constantly available source of visual and auditory tranquility. Water pours from the spa pillow, creating a soothing waterfall with all its tranquil effects. Simply enjoy the serene sound of the falling water or nestle under and feel the warm water sweep down your neck and back. Plus, with the optional LED lighting systems, the Pillowfall is infused with LED light.
         </p>
-        <p style="font-size: 14px; color: #666;">
+        <p class="content-note">
           Standard on South Seas Spas deluxe models. Optional on Island Spas.
         </p>
       </div>
@@ -59,29 +59,29 @@ permalink: /water-features/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <h2>Cascade Falls</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Exclusive to Island Spas</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Exclusive to Island Spas</p>
+        <p class="content-text">
           Elevate your spa experience with the Cascade Falls, a two-tiered waterfall standard on all Island Spas. This elegant feature creates a calming ambiance, combining the gentle flow of water with stunning visual appeal. Relax as the soothing cascade enhances your soak, transforming your spa into a serene retreat.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/water-features/cascade-falls.png" alt="Cascade Falls" class="img-fluid rounded shadow" width="1450" height="967" />
+        {% image "/img/water-features/cascade-falls.png", "Cascade Falls", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
 </section>
 
 <!-- AllegroFall -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/water-features/allegrofall.jpg" alt="AllegroFall" class="img-fluid rounded shadow" width="785" height="611" />
+        {% image "/img/water-features/allegrofall.jpg", "AllegroFall", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>AllegroFall</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard on select spa lines &middot; Exclusive to Artesian Elite</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard on select spa lines &middot; Exclusive to Artesian Elite</p>
+        <p class="content-text">
           The 24 in. AllegroFall provides a relaxing aesthetic or a gentle neck massage. Similar to a waterfall, the AllegroFall creates a serene atmosphere with soothing water sounds and can be used to entertain or warm water rushing gently on your neck. The DynaBrite Elite LED illuminates the AllegroFall projecting an entertaining hue to your personal oasis.
         </p>
       </div>
@@ -95,16 +95,16 @@ permalink: /water-features/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <h2>BellagioFalls</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard and optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard and optional on select spa lines</p>
+        <p class="content-text">
           BellagioFalls features two adjustable arches of water. This dramatic effect enhances the environment of your spa, adding to your sensory experience. Relax while you enjoy the sights and sounds of the BellagioFalls water feature. Your backyard getaway awaits for you to create.
         </p>
-        <p style="font-size: 14px; color: #666;">
+        <p class="content-note">
           Standard on Artesian Elite models. Upgrade option on TidalFit swim spas.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/water-features/bellagiofalls.jpg" alt="BellagioFalls" class="img-fluid rounded shadow" width="800" height="600" />
+        {% image "/img/water-features/bellagiofalls.jpg", "BellagioFalls", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -115,15 +115,15 @@ permalink: /water-features/
 <!-- CTA / Link to Artesian -->
 <section class="site-cta">
   <div class="container text-center">
-    <h2 style="color: white; margin-bottom: 15px;">Explore All Water Features</h2>
-    <p style="font-size: 18px; max-width: 600px; margin: 0 auto 25px; color: rgba(255,255,255,0.9);">
+    <h2 class="content-cta__title">Explore All Water Features</h2>
+    <p class="content-cta__text">
       Learn more about all available water features from Artesian Spas.
     </p>
     <div>
-      <a href="https://artesianspas.com/features-and-accessories/water-features/" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: white; color: #1168b7; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent content-cta__btn" href="https://artesianspas.com/features-and-accessories/water-features/" target="_blank" rel="noopener noreferrer">
         View on Artesian Spas <i class="fas fa-external-link-alt"></i>
       </a>
-      <a href="/contact/" style="display: inline-block; border: 2px solid white; background: transparent; color: white; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent-ghost content-cta__btn" href="/contact/">
         Visit Our Showroom
       </a>
     </div>

@@ -25,17 +25,17 @@ pageFaqs: [{"q": "Who provides hot tub financing at Soakers?", "a": "Financing i
     <div class="row align-items-center">
       <div class="col-lg-7 mb-4">
         <h2>Easy, Affordable Financing</h2>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-text">
           We've partnered with <strong>Mountain America Credit Union</strong> to offer flexible financing options
           for your hot tub purchase. Whether you're looking at a cozy two-person spa or a full-size swim spa,
           there's a payment plan that fits your budget.
         </p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-text">
           The application is quick and easy — you can apply online in just a few minutes or visit us
           in-store and we'll walk you through it.
         </p>
-        <h4 class="mt-4" style="color: #1168b7;">How It Works</h4>
-        <ol style="font-size: 16px; line-height: 2;">
+        <h3 class="mt-4 content-accent">How It Works</h3>
+        <ol class="content-text">
           <li><strong>Pick your spa</strong> — Browse our models in-store or online</li>
           <li><strong>Apply for financing</strong> — Quick online application through Mountain America Credit Union</li>
           <li><strong>Get approved</strong> — Fast decisions so you're not left waiting</li>
@@ -45,9 +45,9 @@ pageFaqs: [{"q": "Who provides hot tub financing at Soakers?", "a": "Financing i
       <div class="col-lg-5 mb-4">
         <div class="card border-0 shadow p-4 text-center" style="background: #f8f9fa; border-radius: 12px;">
           <div class="card-body">
-            <i class="fas fa-dollar-sign fa-3x mb-3" style="color: #1168b7;"></i>
-            <h3 style="margin-bottom: 15px;">Ready to Apply?</h3>
-            <p style="font-size: 16px; color: #555; margin-bottom: 25px;">
+            <i class="fas fa-dollar-sign fa-3x mb-3 content-accent"></i>
+            <h3 class="mb-3">Ready to Apply?</h3>
+            <p style="font-size: 16px; color: var(--soakers-muted); margin-bottom: 25px;">
               Click below to start your financing application with Mountain America Credit Union.
               The process is fast and secure.
             </p>
@@ -56,7 +56,7 @@ pageFaqs: [{"q": "Who provides hot tub financing at Soakers?", "a": "Financing i
                style="display: inline-block; background: #1168b7; color: white; padding: 16px 36px 12px; font-size: 18px; font-weight: 600; border-radius: 5px; text-decoration: none;">
               Apply Now <i class="fas fa-external-link-alt" style="font-size: 14px; margin-left: 5px;"></i>
             </a>
-            <p style="font-size: 13px; color: #888; margin-top: 15px;">
+            <p style="font-size: 13px; color: var(--soakers-muted); margin-top: 15px;">
               You will be redirected to Mountain America Credit Union's secure site.
             </p>
           </div>
@@ -100,15 +100,15 @@ pageFaqs: [{"q": "Who provides hot tub financing at Soakers?", "a": "Financing i
 <!-- Questions CTA -->
 <section class="site-cta">
   <div class="container text-center">
-    <h2 style="color: white; margin-bottom: 15px;">Have Questions About Financing?</h2>
-    <p style="font-size: 18px; max-width: 500px; margin: 0 auto 25px; color: rgba(255,255,255,0.9);">
+    <h2 class="content-cta__title">Have Questions About Financing?</h2>
+    <p class="content-cta__text">
       Give us a call or stop by the store — we're happy to help you find the right plan.
     </p>
     <div>
-      <a href="tel:+18018387727" style="display: inline-block; background: white; color: #1168b7; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent content-cta__btn" href="tel:+18018387727">
         <i class="fas fa-phone-alt"></i> 801-838-SPAS
       </a>
-      <a href="/contact/" style="display: inline-block; border: 2px solid white; background: transparent; color: white; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent-ghost content-cta__btn" href="/contact/">
         Contact Us
       </a>
     </div>

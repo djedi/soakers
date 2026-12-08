@@ -90,14 +90,14 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
         </div>
       </a>
     </div>
-    <p class="text-center mt-4" style="color: #555;">
+    <p class="text-center mt-4" style="color: var(--soakers-muted);">
       Not sure where to start? <a href="/contact/">Visit the Midvale showroom</a> or browse our <a href="/faq/">hot tub FAQs</a>.
     </p>
   </div>
 </section>
 
 <!-- Comparison table: facts from each model page and manufacturer spec pages (see /guides/hot-tub-brands-compared/). -->
-<section class="pt-70 pb-70" style="background-color: #f8f9fa;">
+<section class="pt-70 pb-70 content-section--muted">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-10 guide-body">

@@ -23,9 +23,9 @@ permalink: /contact/
         <div class="card border-0 shadow-sm h-100 text-center p-4">
           <div class="card-body">
             <div class="mb-3">
-              <i class="fas fa-phone-alt fa-3x" style="color: #1168b7;"></i>
+              <i class="fas fa-phone-alt fa-3x content-accent"></i>
             </div>
-            <h4>Call Us</h4>
+            <h2>Call Us</h2>
             <p class="mb-0">
               <a href="tel:+18018387727" style="font-size: 20px; font-weight: 700; color: #0d5495;">
                 801-838-SPAS (7727)
@@ -38,9 +38,9 @@ permalink: /contact/
         <div class="card border-0 shadow-sm h-100 text-center p-4">
           <div class="card-body">
             <div class="mb-3">
-              <i class="fas fa-envelope fa-3x" style="color: #1168b7;"></i>
+              <i class="fas fa-envelope fa-3x content-accent"></i>
             </div>
-            <h4>Email Us</h4>
+            <h2>Email Us</h2>
             <p class="mb-0">
               <a href="mailto:service@soakers.biz" style="font-size: 18px; font-weight: 700; color: #0d5495;">
                 service@soakers.biz
@@ -53,14 +53,14 @@ permalink: /contact/
         <div class="card border-0 shadow-sm h-100 text-center p-4">
           <div class="card-body">
             <div class="mb-3">
-              <i class="fas fa-map-marker-alt fa-3x" style="color: #1168b7;"></i>
+              <i class="fas fa-map-marker-alt fa-3x content-accent"></i>
             </div>
-            <h4>Visit Us</h4>
-            <p style="font-size: 16px; margin-bottom: 5px;">
+            <h2>Visit Us</h2>
+            <p class="content-text mb-1">
               <strong>6905 S State St, Suite A</strong><br>
               Midvale, UT 84047
             </p>
-            <p style="color: #666; font-size: 14px; margin-bottom: 0;">
+            <p style="color: var(--soakers-muted); font-size: 14px; margin-bottom: 0;">
               Mon – Sat: 10:00 AM – 5:00 PM
             </p>
           </div>

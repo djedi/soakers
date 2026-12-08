@@ -21,7 +21,7 @@ permalink: /led-lighting/
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-8 mx-auto mb-4">
-        <p style="font-size: 18px; line-height: 1.8; text-align: center;">
+        <p class="content-text content-text--lg text-center">
           Our lighting at Artesian Spas provides a constant source of visual tranquility. Lighting and color both play very important roles in our lives, whether we realize it or not. With many options to choose from, you can explore the lighting and color combinations that best fit your hot tub lighting desires.
         </p>
       </div>
@@ -30,19 +30,19 @@ permalink: /led-lighting/
 </section>
 
 <!-- Midnight Glow LED -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/midnight-glow.gif" alt="Midnight Glow LED" class="img-fluid rounded shadow" width="768" height="576" />
+        <video class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" width="768" height="576" autoplay muted loop playsinline aria-label="Midnight Glow LED"></video>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Midnight Glow LED</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard on select spa lines</p>
+        <p class="content-text">
           Standard feature on Artesian Elite:
         </p>
-        <ul style="font-size: 16px; line-height: 2;">
+        <ul class="content-text">
           <li>(4) Corner Cabinet Lighting</li>
           <li>(4) Side Kick Rail Lighting</li>
         </ul>
@@ -57,29 +57,29 @@ permalink: /led-lighting/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <h2>Island Elite Lighting</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Exclusive to Island Spas</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Exclusive to Island Spas</p>
+        <p class="content-text">
           Upgrade to Elite lighting to enhance your hot tub with illuminated valve handles and exterior corners for a stunning, modern nighttime look.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/elite-lighting-island.webp" alt="Island Elite Lighting" class="img-fluid rounded shadow" width="1450" height="967" />
+        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
 </section>
 
 <!-- Kick Rail LED -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/kick-rail-led.gif" alt="Kick Rail LED" class="img-fluid rounded shadow" width="600" height="375" />
+        <video class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" width="600" height="375" autoplay muted loop playsinline aria-label="Kick Rail LED"></video>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Kick Rail LED</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard and optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard and optional on select spa lines</p>
+        <p class="content-text">
           Standard feature on South Seas LE &amp; BE models. Requires DynaStar, DynaPoint, or DynaBrite.
         </p>
       </div>
@@ -93,12 +93,12 @@ permalink: /led-lighting/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <h2>DynaBrite&trade; LED</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard and optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard and optional on select spa lines</p>
+        <p class="content-text">
           Standard feature on Artesian Elite. Optional on TidalFit Dual Temps.
         </p>
-        <p style="font-size: 16px; line-height: 1.8;"><strong>Artesian Elite Spas specs:</strong></p>
-        <ul style="font-size: 16px; line-height: 2;">
+        <p class="content-text"><strong>Artesian Elite Spas specs:</strong></p>
+        <ul class="content-text">
           <li>(1) 5 in. LED Light</li>
           <li>(5) 2 in. LED Lights</li>
           <li>Illuminates Clear Dual Footblaster Jets</li>
@@ -106,26 +106,26 @@ permalink: /led-lighting/
         </ul>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/dynabrite.jpg" alt="DynaBrite LED lighting with BellagioFalls" class="img-fluid rounded shadow" width="800" height="600" />
+        {% image "/img/led-lighting/dynabrite.jpg", "DynaBrite LED lighting with BellagioFalls", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
 </section>
 
 <!-- DynaStar LED -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/dynastar.jpg" alt="DynaStar LED" class="img-fluid rounded shadow" width="541" height="407" />
+        {% image "/img/led-lighting/dynastar.jpg", "DynaStar LED", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>DynaStar&trade; LED</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Standard and optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Standard and optional on select spa lines</p>
+        <p class="content-text">
           Standard feature on South Seas deluxe models. Optional feature on South Seas standard models.
         </p>
-        <ul style="font-size: 16px; line-height: 2;">
+        <ul class="content-text">
           <li>(1) 3.5 in. LED Light</li>
           <li>(4) 2 in. LED Lights</li>
         </ul>
@@ -140,13 +140,13 @@ permalink: /led-lighting/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
         <h2>10 Multicolor LED</h2>
-        <p style="font-size: 14px; color: #888; margin-bottom: 10px;">Optional on select spa lines</p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-note">Optional on select spa lines</p>
+        <p class="content-text">
           Optional feature on TidalFit, South Seas standard models, and Garden Spas.
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <img src="/img/led-lighting/multicolor-led.jpg" alt="10 Multicolor LED" class="img-fluid rounded shadow" width="500" height="500" />
+        {% image "/img/led-lighting/multicolor-led.jpg", "10 Multicolor LED", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -157,15 +157,15 @@ permalink: /led-lighting/
 <!-- CTA / Link to Artesian -->
 <section class="site-cta">
   <div class="container text-center">
-    <h2 style="color: white; margin-bottom: 15px;">Explore All Lighting Options</h2>
-    <p style="font-size: 18px; max-width: 600px; margin: 0 auto 25px; color: rgba(255,255,255,0.9);">
+    <h2 class="content-cta__title">Explore All Lighting Options</h2>
+    <p class="content-cta__text">
       Learn more about all available LED lighting options from Artesian Spas.
     </p>
     <div>
-      <a href="https://artesianspas.com/features-and-accessories/lighting/" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: white; color: #1168b7; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent content-cta__btn" href="https://artesianspas.com/features-and-accessories/lighting/" target="_blank" rel="noopener noreferrer">
         View on Artesian Spas <i class="fas fa-external-link-alt"></i>
       </a>
-      <a href="/contact/" style="display: inline-block; border: 2px solid white; background: transparent; color: white; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent-ghost content-cta__btn" href="/contact/">
         Visit Our Showroom
       </a>
     </div>

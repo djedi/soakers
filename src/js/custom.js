@@ -68,21 +68,31 @@
     });
 
     // --- Accordions (FAQ) ---
-    document.querySelectorAll('.accordion-title').forEach(function (title) {
-        title.addEventListener('click', function () {
-            var content = title.nextElementSibling;
-            var isOpen = title.classList.contains('active');
-            document.querySelectorAll('.accordion-title').forEach(function (other) {
-                other.classList.remove('active');
-                var c = other.nextElementSibling;
-                if (c && c.classList.contains('accordion-content')) {
-                    c.style.display = 'none';
-                }
-            });
-            if (!isOpen && content && content.classList.contains('accordion-content')) {
-                title.classList.add('active');
-                content.style.display = 'block';
-            }
+    // Titles act as disclosure buttons (keyboard and screen-reader friendly).
+    var accTitles = document.querySelectorAll('.accordion-title');
+    function setAcc(title, open) {
+        var c = title.nextElementSibling;
+        title.classList.toggle('active', open);
+        title.setAttribute('aria-expanded', String(open));
+        if (c && c.classList.contains('accordion-content')) c.style.display = open ? 'block' : 'none';
+    }
+    accTitles.forEach(function (title, i) {
+        var c = title.nextElementSibling;
+        title.setAttribute('role', 'button');
+        title.setAttribute('tabindex', '0');
+        title.setAttribute('aria-expanded', 'false');
+        if (c && c.classList.contains('accordion-content')) {
+            if (!c.id) c.id = 'acc-panel-' + i;
+            title.setAttribute('aria-controls', c.id);
+        }
+        function toggle() {
+            var open = !title.classList.contains('active');
+            accTitles.forEach(function (o) { setAcc(o, false); });
+            if (open) setAcc(title, true);
+        }
+        title.addEventListener('click', toggle);
+        title.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
         });
     });
 
