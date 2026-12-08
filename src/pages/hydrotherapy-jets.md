@@ -26,7 +26,7 @@ permalink: /hydrotherapy-jets/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/jets/artesian-elite-jets.jpg", "Artesian Elite Jets", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/jets/artesian-elite-jets.jpg", "Artesian Elite Jets", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -41,7 +41,7 @@ permalink: /hydrotherapy-jets/
     </div>
     <div class="row align-items-center mb-5">
       <div class="col-lg-6 mb-4">
-        {% image "/img/jets/jets-hero.jpg", "Artesian Elite Jets", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/jets/jets-hero.jpg", "Artesian Elite Jets", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <div class="mb-4">
@@ -85,7 +85,7 @@ permalink: /hydrotherapy-jets/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/jets/helix-jets.jpg", "Helix Jets", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/jets/helix-jets.jpg", "Helix Jets", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -96,7 +96,7 @@ permalink: /hydrotherapy-jets/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/jets/footblasters.jpg", "Footblaster Jets", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/jets/footblasters.jpg", "Footblaster Jets", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Footblasters</h2>
@@ -133,7 +133,7 @@ permalink: /hydrotherapy-jets/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/jets/neck-jets.jpg", "Neck Jets", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/jets/neck-jets.jpg", "Neck Jets", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Neck Jets</h2>

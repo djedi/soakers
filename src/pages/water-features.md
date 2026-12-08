@@ -26,7 +26,7 @@ permalink: /water-features/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/water-features-hero.png", "Water Features", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/water-features/water-features-hero.png", "Water Features", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -37,7 +37,7 @@ permalink: /water-features/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/pillowfall.webp", "PillowFall Water Feature", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/water-features/pillowfall.webp", "PillowFall Water Feature", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>PillowFall</h2>
@@ -65,7 +65,7 @@ permalink: /water-features/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/cascade-falls.png", "Cascade Falls", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/water-features/cascade-falls.png", "Cascade Falls", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -76,7 +76,7 @@ permalink: /water-features/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/allegrofall.jpg", "AllegroFall", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/water-features/allegrofall.jpg", "AllegroFall", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>AllegroFall</h2>
@@ -104,7 +104,7 @@ permalink: /water-features/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/bellagiofalls.jpg", "BellagioFalls", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/water-features/bellagiofalls.jpg", "BellagioFalls", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>

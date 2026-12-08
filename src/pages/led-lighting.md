@@ -35,7 +35,7 @@ permalink: /led-lighting/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
         <video aria-describedby="midnight-glow-desc" class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" poster="/img/led-lighting/midnight-glow-poster.jpg" width="768" height="576" controls muted loop playsinline preload="none" aria-label="Midnight Glow LED"></video>
-        <p class="content-note mt-2" id="midnight-glow-desc">Video: the cabinet corner and rail lights cycle through colors.</p>
+        <p class="content-note mt-2" id="midnight-glow-desc">Video: the tub interior and the cabinet corner and rail lights change color together, cycling through several colors.</p>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Midnight Glow LED</h2>
@@ -64,7 +64,7 @@ permalink: /led-lighting/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -108,7 +108,7 @@ permalink: /led-lighting/
         </ul>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/dynabrite.jpg", "DynaBrite LED lighting with BellagioFalls", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/dynabrite.jpg", "DynaBrite LED lighting with BellagioFalls", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -119,7 +119,7 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/dynastar.jpg", "DynaStar LED", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/dynastar.jpg", "DynaStar LED", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>DynaStar&trade; LED</h2>
@@ -148,7 +148,7 @@ permalink: /led-lighting/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/multicolor-led.jpg", "10 Multicolor LED", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/multicolor-led.jpg", "10 Multicolor LED", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>

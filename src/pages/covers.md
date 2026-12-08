@@ -26,7 +26,7 @@ permalink: /covers/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/covers/covers-hero.png", "Hot tub with All Seasons Shield Cover", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/covers/covers-hero.png", "Hot tub with All Seasons Shield Cover", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -45,7 +45,7 @@ permalink: /covers/
     <div class="row text-center">
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-stone.jpg", "Stone vinyl cover", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-stone.jpg", "Stone vinyl cover", "(min-width: 1200px) 350px, (min-width: 992px) 290px, (min-width: 768px) 330px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Stone</h3>
           </div>
@@ -53,7 +53,7 @@ permalink: /covers/
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-black.jpg", "Black vinyl cover", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-black.jpg", "Black vinyl cover", "(min-width: 1200px) 350px, (min-width: 992px) 290px, (min-width: 768px) 330px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Black</h3>
           </div>
@@ -61,7 +61,7 @@ permalink: /covers/
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-pinot.jpg", "Pinot vinyl cover", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-pinot.jpg", "Pinot vinyl cover", "(min-width: 1200px) 350px, (min-width: 992px) 290px, (min-width: 768px) 330px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Pinot</h3>
           </div>
@@ -90,7 +90,7 @@ permalink: /covers/
         </ul>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/covers/all-seasons-shield.jpg", "All Seasons Shield Cover in Midnight", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/covers/all-seasons-shield.jpg", "All Seasons Shield Cover in Midnight", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -108,12 +108,12 @@ permalink: /covers/
     </div>
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/covers/hydraulic-lifter.jpg", "Hydraulic cover lifter", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/covers/hydraulic-lifter.jpg", "Hydraulic cover lifter", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
         <h3 class="content-accent mt-3">Hydraulic Cover Lifter</h3>
         <p>Uses a hydraulic cylinder to assist with lifting the cover.</p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/covers/manual-lifter.jpg", "Manual cover lifter", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/covers/manual-lifter.jpg", "Manual cover lifter", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
         <h3 class="content-accent mt-3">Manual Cover Lifter</h3>
         <p>Relies on manual lifting to remove and replace the cover.</p>
       </div>
