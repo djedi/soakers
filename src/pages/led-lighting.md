@@ -34,7 +34,7 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" width="768" height="576" autoplay muted loop playsinline aria-label="Midnight Glow LED"></video>
+        <video class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" poster="/img/led-lighting/midnight-glow-poster.jpg" width="768" height="576" controls muted loop playsinline preload="none" aria-label="Midnight Glow LED"></video>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Midnight Glow LED</h2>
@@ -74,7 +74,7 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" width="600" height="375" autoplay muted loop playsinline aria-label="Kick Rail LED"></video>
+        <video class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" poster="/img/led-lighting/kick-rail-led-poster.jpg" width="600" height="375" controls muted loop playsinline preload="none" aria-label="Kick Rail LED"></video>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Kick Rail LED</h2>

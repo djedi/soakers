@@ -121,7 +121,7 @@ permalink: /hydrotherapy-jets/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/jets/clear-led-footblasters.mp4" width="480" height="360" autoplay muted loop playsinline aria-label="Clear LED Dual Footblasters"></video>
+        <video class="img-fluid rounded shadow" src="/img/jets/clear-led-footblasters.mp4" poster="/img/jets/clear-led-footblasters-poster.jpg" width="480" height="360" controls muted loop playsinline preload="none" aria-label="Clear LED Dual Footblasters"></video>
       </div>
     </div>
   </div>

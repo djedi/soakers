@@ -2,7 +2,7 @@
     list ({ q, a }). Answers may contain simple HTML links; the schema copy is
     plain text so it always matches what's on the page. -#}
 {%- if pageFaqs and pageFaqs.length %}
-<section class="pt-70 pb-70 page-faqs content-section--muted"{% if faqBg %}{% endif %}>
+<section class="pt-70 pb-70 page-faqs{% if faqBg %} content-section--muted{% endif %}">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-9">

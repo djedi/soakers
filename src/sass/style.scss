@@ -2203,8 +2203,33 @@ blockquote {
 }
 
 .accordion-title__heading {
+  flex: 1;
   margin: 0;
   font-size: 1.125rem;
+}
+
+/* Native button injected by custom.js inside each FAQ heading */
+.accordion-title__btn {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid var(--soakers-blue);
+    outline-offset: 0;
+  }
+}
+
+.accordion-content[hidden] {
+  display: none;
 }
 
 /* ==============================================

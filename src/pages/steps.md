@@ -76,12 +76,12 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
         {% image "/img/steps/modular-black.png", "Modular Step in Black", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
-        <h3 class="content-accent mt-3">Modular Step</h3>
+        <h2 class="content-card-title content-accent mt-3">Modular Step</h2>
         <p class="content-note">Available for all lines &middot; Black</p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
         {% image "/img/steps/5-steps.jpg", "5-Steps for TidalFit", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
-        <h3 class="content-accent mt-3">5-Steps</h3>
+        <h2 class="content-card-title content-accent mt-3">5-Steps</h2>
         <p class="content-note">Available for TidalFit &middot; Black</p>
       </div>
     </div>
