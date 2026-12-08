@@ -68,21 +68,38 @@
     });
 
     // --- Accordions (FAQ) ---
-    document.querySelectorAll('.accordion-title').forEach(function (title) {
-        title.addEventListener('click', function () {
-            var content = title.nextElementSibling;
-            var isOpen = title.classList.contains('active');
-            document.querySelectorAll('.accordion-title').forEach(function (other) {
-                other.classList.remove('active');
-                var c = other.nextElementSibling;
-                if (c && c.classList.contains('accordion-content')) {
-                    c.style.display = 'none';
-                }
-            });
-            if (!isOpen && content && content.classList.contains('accordion-content')) {
-                title.classList.add('active');
-                content.style.display = 'block';
-            }
+    // Each question heading gets a native <button> (so it stays a heading for
+    // screen readers). Panels are only collapsed once their button exists, so
+    // answers remain readable if this script never runs.
+    var accButtons = [];
+    function setAcc(btn, open) {
+        var panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', String(open));
+        btn.closest('.accordion-title').classList.toggle('active', open);
+        if (panel) panel.hidden = !open;
+    }
+    document.querySelectorAll('.accordion-title').forEach(function (title, i) {
+        var panel = title.nextElementSibling;
+        var heading = title.querySelector('h1, h2, h3, h4, h5, h6') || title;
+        if (!panel || !panel.classList.contains('accordion-content')) return;
+        if (!panel.id) panel.id = 'acc-panel-' + i;
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'accordion-title__btn';
+        btn.setAttribute('aria-controls', panel.id);
+        while (heading.firstChild) btn.appendChild(heading.firstChild);
+        heading.appendChild(btn);
+        accButtons.push(btn);
+        if (title.parentElement) title.parentElement.classList.add('accordion--js');
+        setAcc(btn, false);
+        btn.addEventListener('click', function () {
+            var open = btn.getAttribute('aria-expanded') !== 'true';
+            accButtons.forEach(function (o) { setAcc(o, false); });
+            if (open) setAcc(btn, true);
+        });
+        // Clicks on the title padding (outside the button) act on it too
+        title.addEventListener('click', function (e) {
+            if (!btn.contains(e.target)) btn.click();
         });
     });
 

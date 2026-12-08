@@ -5,63 +5,8 @@
 	},
 
 	{
-   "title":"Terms&nbsp;and&nbsp;Conditions",
-   "slug":"terms-and-conditions"
-	},
-
-	{
-   "title":"Hot Tub FAQs for&nbsp;Utah&nbsp;Buyers",
-   "slug":"hot-tub-faqs-for-utah-buyers"
-	},
-
-	{
-   "title":"Health & Wellness Benefits of&nbsp;Hot&nbsp;Tubs",
-   "slug":"health-and-wellness-benefits-of-hot-tubs"
-	},
-
-	{
    "title":"Hot Tubs & Swim Spas in Salt&nbsp;Lake&nbsp;City",
    "slug":"hot-tubs-and-swim-spas-in-salt-lake-city"
-	},
-
-	{
-   "title":"About Our Midvale Hot&nbsp;Tub&nbsp;Dealership",
-   "slug":"about-our-midvale-hot-tub-dealership"
-	},
-
-	{
-   "title":"Contact Us & Request&nbsp;a&nbsp;Quote",
-   "slug":"contact-us-and-request-a-quote"
-	},
-
-	{
-   "title":"Protective Hot&nbsp;Tub&nbsp;Covers",
-   "slug":"protective-hot-tub-covers"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;Hydrotherapy&nbsp;Jets",
-   "slug":"hot-tub-hydrotherapy-jets"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;LED&nbsp;Lighting",
-   "slug":"hot-tub-led-lighting"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;Stereo&nbsp;Systems",
-   "slug":"hot-tub-stereo-systems"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;Water&nbsp;Features",
-   "slug":"hot-tub-water-features"
-	},
-
-	{
-   "title":"Hot Tub Financing&nbsp;in&nbsp;Utah",
-   "slug":"hot-tub-financing-in-utah"
 	},
 
 	{
@@ -85,11 +30,6 @@
 	},
 
 	{
-   "title":"Hot Tub Buying Guides&nbsp;for&nbsp;Utah",
-   "slug":"hot-tub-buying-guides-for-utah"
-	},
-
-	{
    "title":"Swim Spa vs Pool in Utah: Cost, Space&nbsp;&&nbsp;Seasons",
    "slug":"swim-spa-vs-pool-in-utah-cost-space-and-seasons"
 	},
@@ -102,11 +42,6 @@
 	{
    "title":"Hot Tubs & Hot Tub Repair in&nbsp;Draper,&nbsp;UT",
    "slug":"hot-tubs-and-hot-tub-repair-in-draper-ut"
-	},
-
-	{
-   "title":"Hot Tub Service Areas Around Salt&nbsp;Lake&nbsp;City",
-   "slug":"hot-tub-service-areas-around-salt-lake-city"
 	},
 
 	{
@@ -140,13 +75,28 @@
 	},
 
 	{
-   "title":"Hot Tub Steps: Safety&nbsp;&&nbsp;Style",
-   "slug":"hot-tub-steps-safety-and-style"
+   "title":"Contact Us & Request&nbsp;a&nbsp;Quote",
+   "slug":"contact-us-and-request-a-quote"
 	},
 
 	{
-   "title":"Covana Automated&nbsp;Spa&nbsp;Covers",
-   "slug":"covana-automated-spa-covers"
+   "title":"Hot Tub Financing&nbsp;in&nbsp;Utah",
+   "slug":"hot-tub-financing-in-utah"
+	},
+
+	{
+   "title":"Hot Tub Buying Guides&nbsp;for&nbsp;Utah",
+   "slug":"hot-tub-buying-guides-for-utah"
+	},
+
+	{
+   "title":"Health & Wellness Benefits of&nbsp;Hot&nbsp;Tubs",
+   "slug":"health-and-wellness-benefits-of-hot-tubs"
+	},
+
+	{
+   "title":"Hot Tub Service Areas Around Salt&nbsp;Lake&nbsp;City",
+   "slug":"hot-tub-service-areas-around-salt-lake-city"
 	},
 
 	{
@@ -157,6 +107,11 @@
 	{
    "title":"Garden Spas Plug-and-Play&nbsp;Hot&nbsp;Tubs",
    "slug":"garden-spas-plug-and-play-hot-tubs"
+	},
+
+	{
+   "title":"Hot Tubs & Swim Spas for Sale in Salt&nbsp;Lake&nbsp;City",
+   "slug":"hot-tubs-and-swim-spas-for-sale-in-salt-lake-city"
 	},
 
 	{
@@ -200,12 +155,57 @@
 	},
 
 	{
+   "title":"Terms&nbsp;and&nbsp;Conditions",
+   "slug":"terms-and-conditions"
+	},
+
+	{
+   "title":"Hot Tub FAQs for&nbsp;Utah&nbsp;Buyers",
+   "slug":"hot-tub-faqs-for-utah-buyers"
+	},
+
+	{
    "title":"Hot Tub Repair & Service in Salt&nbsp;Lake&nbsp;City",
    "slug":"hot-tub-repair-and-service-in-salt-lake-city"
 	},
 
 	{
-   "title":"Hot Tubs & Swim Spas for Sale in Salt&nbsp;Lake&nbsp;City",
-   "slug":"hot-tubs-and-swim-spas-for-sale-in-salt-lake-city"
+   "title":"About Our Midvale Hot&nbsp;Tub&nbsp;Dealership",
+   "slug":"about-our-midvale-hot-tub-dealership"
+	},
+
+	{
+   "title":"Covana Automated&nbsp;Spa&nbsp;Covers",
+   "slug":"covana-automated-spa-covers"
+	},
+
+	{
+   "title":"Protective Hot&nbsp;Tub&nbsp;Covers",
+   "slug":"protective-hot-tub-covers"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;Hydrotherapy&nbsp;Jets",
+   "slug":"hot-tub-hydrotherapy-jets"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;LED&nbsp;Lighting",
+   "slug":"hot-tub-led-lighting"
+	},
+
+	{
+   "title":"Hot Tub Steps: Safety&nbsp;&&nbsp;Style",
+   "slug":"hot-tub-steps-safety-and-style"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;Stereo&nbsp;Systems",
+   "slug":"hot-tub-stereo-systems"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;Water&nbsp;Features",
+   "slug":"hot-tub-water-features"
 	}
 ]

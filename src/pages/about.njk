@@ -20,17 +20,17 @@ permalink: /about/
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4">
-        <img src="/img/gallery/storefront.jpg" alt="Soakers storefront in Midvale, Utah" class="img-fluid rounded shadow" style="width:100%;" width="2012" height="1240">
+        {% image "/img/gallery/storefront.jpg", "Soakers storefront in Midvale, Utah", "(min-width: 1200px) 540px, (min-width: 992px) 450px, (min-width: 768px) 690px, (min-width: 576px) 510px, calc(100vw - 30px)", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Your Local Hot Tub Experts</h2>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-text">
           Soakers, LLC is a family-owned hot tub dealership in Midvale, Utah, founded in 2011 and run by
           Harvey, Wendy, and their family. When you visit the showroom, you're talking to the owners. We're passionate about helping 
           families find the perfect spa for their home — whether you're looking for relaxation, hydrotherapy, 
           or a backyard upgrade the whole family can enjoy.
         </p>
-        <p style="font-size: 16px; line-height: 1.8;">
+        <p class="content-text">
           We don't just sell hot tubs — we service them too. Our team is here to help you with maintenance, 
           repairs, and keeping your spa running at its best for years to come.
         </p>
@@ -40,7 +40,7 @@ permalink: /about/
 </section>
 
 <!-- Brands Section -->
-<section class="pb-70" style="background-color: #f8f9fa;">
+<section class="pb-70 content-section--muted">
   <div class="container pt-70">
     <div class="text-center mb-50">
       <h2>Brands We Carry</h2>
@@ -50,7 +50,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/spa-models/island-spas/">Artesian Spas</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/spa-models/island-spas/">Artesian Spas</a></h3>
             <p>Island Spas and <a href="/spa-models/artesian-elite/">Elite series</a> with industry-leading customization and the patented DIRECTFLOW Personal Control® System.</p>
           </div>
         </div>
@@ -58,7 +58,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/spa-models/nordic-luxury/">Nordic Hot Tubs</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/spa-models/nordic-luxury/">Nordic Hot Tubs</a></h3>
             <p><a href="/spa-models/nordic-luxury/">Luxury</a>, <a href="/spa-models/nordic-sport/">Sport</a>, <a href="/spa-models/nordic-modern/">Modern</a>, <a href="/spa-models/nordic-classic/">Classic</a>, and <a href="/spa-models/nordic-all-in-110v/">ALL-IN-110V</a> series. Quality craftsmanship at every price point.</p>
           </div>
         </div>
@@ -66,7 +66,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/spa-models/swim-spas/">TidalFit Swim Spas</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/spa-models/swim-spas/">TidalFit Swim Spas</a></h3>
             <p>A pool, hot tub, and aquatic gym all-in-one. Less cost, less space, less maintenance than a full pool.</p>
           </div>
         </div>
@@ -74,7 +74,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/spa-models/south-seas-spas/">South Seas Spas</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/spa-models/south-seas-spas/">South Seas Spas</a></h3>
             <p>Quality spas at accessible price points. Great value without compromising on features.</p>
           </div>
         </div>
@@ -82,7 +82,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/spa-models/garden-spas/">Garden Spas</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/spa-models/garden-spas/">Garden Spas</a></h3>
             <p>Compact, efficient spas for any space. Perfect when you want a hot tub without a huge footprint.</p>
           </div>
         </div>
@@ -90,7 +90,7 @@ permalink: /about/
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100 p-4">
           <div class="card-body">
-            <h3 style="color: #1168b7; font-size: 22px;"><a href="/covana/">Covana</a></h3>
+            <h3 class="content-card-title content-accent"><a href="/covana/">Covana</a></h3>
             <p>Automated spa covers that rise at the turn of a key into a gazebo-style enclosure, then close into an insulated, weather-tight cover.</p>
           </div>
         </div>
@@ -116,18 +116,18 @@ permalink: /about/
 <!-- Visit CTA -->
 <section class="site-cta">
   <div class="container text-center">
-    <h2 style="color: white; margin-bottom: 15px;">Come See Us!</h2>
-    <p style="font-size: 18px; max-width: 500px; margin: 0 auto 10px; color: rgba(255,255,255,0.9);">
+    <h2 class="content-cta__title">Come See Us!</h2>
+    <p class="content-cta__text">
       <strong>6905 S State St, Suite A, Midvale, UT 84047</strong>
     </p>
-    <p style="font-size: 16px; color: rgba(255,255,255,0.85); margin-bottom: 25px;">
+    <p class="content-cta__text">
       Monday – Saturday, 10:00 AM – 5:00 PM
     </p>
     <div>
-      <a href="tel:+18018387727" style="display: inline-block; background: white; color: #1168b7; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent content-cta__btn" href="tel:+18018387727">
         <i class="fas fa-phone-alt"></i> 801-838-SPAS
       </a>
-      <a href="/contact/" style="display: inline-block; border: 2px solid white; background: transparent; color: white; margin: 5px; padding: 14px 30px 10px; font-size: 18px; font-weight: 500; border-radius: 5px; text-decoration: none;">
+      <a class="btn-on-accent-ghost content-cta__btn" href="/contact/">
         Get Directions
       </a>
     </div>
