@@ -1033,7 +1033,7 @@ main .steps li.steps__item {
 }
 
 .line-card__title {
-  margin-bottom: 0.375rem;
+  margin: 0 0 0.375rem;
   color: var(--soakers-blue-dark);
   font-family: var(--soakers-font-display);
   font-size: 1.25rem;
@@ -1696,15 +1696,17 @@ blockquote {
   gap: 1.25rem;
 
   a {
-    display: inline-block;
-    padding: 0.625rem 0;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
   }
 }
 
 /* Comfortable tap targets for footer links */
 .footer__list a {
-  display: inline-block;
-  padding: 0.375rem 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
 }
 
 /* ==============================================
@@ -2018,8 +2020,7 @@ blockquote {
 }
 
 @media (width <= 767.98px) {
-  .topbar__item--address,
-  .topbar__item--hours {
+  .topbar__item--address {
     display: none;
   }
 
@@ -2028,12 +2029,6 @@ blockquote {
     right: auto;
     bottom: 1.75rem;
     left: 1.25rem;
-  }
-}
-
-@media (width >= 768px) {
-  .topbar__item--status {
-    display: none;
   }
 }
 

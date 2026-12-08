@@ -40,7 +40,8 @@ A family-run dealership where you talk to the owners (Harvey, Wendy and their fa
 ## Evidence on Hand
 - Google rating and review count come from `src/_data/reviews.js`, a single source of truth. Never hard-code these numbers.
 - Real photos: storefront, gallery, spa models, Covana covers and features (`src/img/`).
-- No individual testimonials, awards or sales figures are recorded. Do not fabricate them.
+- Six published Google review excerpts with reviewer names live in `src/_includes/testimonials.njk`. Use only these real quotes; never invent or edit testimonials.
+- No awards or sales figures are recorded. Do not fabricate them.
 
 ## Product Principles
 1. Local and personal beats generic: name the owners, the showroom and the Wasatch Front.

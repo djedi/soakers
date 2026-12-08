@@ -138,8 +138,10 @@
     });
 
     // --- Showroom open/closed status (Mon-Sat 10 AM - 5 PM, Mountain Time) ---
+    // Static hours stay in the markup as the fallback; refreshed every minute
+    // and when the tab becomes visible so a long-open page never goes stale.
     var statusEls = document.querySelectorAll('[data-open-status]');
-    if (statusEls.length && window.Intl) {
+    function updateOpenStatus() {
         try {
             var parts = new Intl.DateTimeFormat('en-US', {
                 timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', hour12: false
@@ -157,6 +159,13 @@
             else msg = 'Closed now, opens tomorrow at 10 AM';
             statusEls.forEach(function (el) { el.textContent = msg; });
         } catch (e) { /* keep the static hours */ }
+    }
+    if (statusEls.length && window.Intl) {
+        updateOpenStatus();
+        setInterval(updateOpenStatus, 60000);
+        document.addEventListener('visibilitychange', function () {
+            if (!document.hidden) updateOpenStatus();
+        });
     }
 
     // --- Click-to-load Google Map ---
