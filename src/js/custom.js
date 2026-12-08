@@ -54,9 +54,13 @@
     var closeTapMenus = function (e) {
         if (!e.matches) return;
         document.querySelectorAll('.dropdown.show').forEach(function (d) {
-            d.classList.remove('show');
             var t = d.querySelector('.dropdown-toggle');
-            if (t) t.setAttribute('aria-expanded', 'false');
+            var hadFocus = d.contains(document.activeElement) && document.activeElement !== t;
+            d.classList.remove('show');
+            if (t) {
+                t.setAttribute('aria-expanded', 'false');
+                if (hadFocus) t.focus();
+            }
         });
     };
     if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
