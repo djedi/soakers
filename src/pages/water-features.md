@@ -26,7 +26,7 @@ permalink: /water-features/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/water-features/water-features-hero.png", "Water Features", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/water-features/water-features-hero.png", "Water Features", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>

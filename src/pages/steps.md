@@ -28,7 +28,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/steps/steps-hero.jpg", "Hot tub with steps", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/steps/steps-hero.jpg", "Hot tub with steps", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -44,7 +44,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
     <div class="row text-center">
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-mocha.jpg", "Monarch Elite Steps in Mocha", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-mocha.jpg", "Monarch Elite Steps in Mocha", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Mocha</h3>
           </div>
@@ -52,7 +52,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-smoke.jpg", "Monarch Elite Steps in Smoke", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-smoke.jpg", "Monarch Elite Steps in Smoke", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Smoke</h3>
           </div>
@@ -60,7 +60,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-noir.jpg", "Monarch Elite Steps in Noir", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-noir.jpg", "Monarch Elite Steps in Noir", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Noir</h3>
           </div>

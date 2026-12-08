@@ -34,7 +34,8 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" poster="/img/led-lighting/midnight-glow-poster.jpg" width="768" height="576" controls muted loop playsinline preload="none" aria-label="Midnight Glow LED"></video>
+        <video aria-describedby="midnight-glow-desc" class="img-fluid rounded shadow" src="/img/led-lighting/midnight-glow.mp4" poster="/img/led-lighting/midnight-glow-poster.jpg" width="768" height="576" controls muted loop playsinline preload="none" aria-label="Midnight Glow LED"></video>
+        <p class="content-note mt-2" id="midnight-glow-desc">Video: the cabinet corner and rail lights cycle through colors.</p>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Midnight Glow LED</h2>
@@ -63,7 +64,7 @@ permalink: /led-lighting/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -74,7 +75,8 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" poster="/img/led-lighting/kick-rail-led-poster.jpg" width="600" height="375" controls muted loop playsinline preload="none" aria-label="Kick Rail LED"></video>
+        <video aria-describedby="kick-rail-led-desc" class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" poster="/img/led-lighting/kick-rail-led-poster.jpg" width="600" height="375" controls muted loop playsinline preload="none" aria-label="Kick Rail LED"></video>
+        <p class="content-note mt-2" id="kick-rail-led-desc">Video: the light strip beneath the cabinet shifts from cyan to green.</p>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Kick Rail LED</h2>

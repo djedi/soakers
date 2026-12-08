@@ -26,7 +26,7 @@ permalink: /covers/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/covers/covers-hero.png", "Hot tub with All Seasons Shield Cover", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/covers/covers-hero.png", "Hot tub with All Seasons Shield Cover", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -45,7 +45,7 @@ permalink: /covers/
     <div class="row text-center">
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-stone.jpg", "Stone vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-stone.jpg", "Stone vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Stone</h3>
           </div>
@@ -53,7 +53,7 @@ permalink: /covers/
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-black.jpg", "Black vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-black.jpg", "Black vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Black</h3>
           </div>
@@ -61,7 +61,7 @@ permalink: /covers/
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/covers/vinyl-pinot.jpg", "Pinot vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 50vw, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/covers/vinyl-pinot.jpg", "Pinot vinyl cover", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Pinot</h3>
           </div>

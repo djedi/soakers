@@ -26,7 +26,7 @@ permalink: /hydrotherapy-jets/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/jets/artesian-elite-jets.jpg", "Artesian Elite Jets", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/jets/artesian-elite-jets.jpg", "Artesian Elite Jets", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -121,7 +121,8 @@ permalink: /hydrotherapy-jets/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        <video class="img-fluid rounded shadow" src="/img/jets/clear-led-footblasters.mp4" poster="/img/jets/clear-led-footblasters-poster.jpg" width="480" height="360" controls muted loop playsinline preload="none" aria-label="Clear LED Dual Footblasters"></video>
+        <video aria-describedby="clear-led-footblasters-desc" class="img-fluid rounded shadow" src="/img/jets/clear-led-footblasters.mp4" poster="/img/jets/clear-led-footblasters-poster.jpg" width="480" height="360" controls muted loop playsinline preload="none" aria-label="Clear LED Dual Footblasters"></video>
+        <p class="content-note mt-2" id="clear-led-footblasters-desc">Video: the two footwell jets glow and change color from yellow-green to green.</p>
       </div>
     </div>
   </div>
