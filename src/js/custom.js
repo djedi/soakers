@@ -54,12 +54,21 @@
     var closeTapMenus = function (e) {
         if (!e.matches) return;
         document.querySelectorAll('.dropdown.show').forEach(function (d) {
-            // Focus stays put: the desktop :focus-within rule keeps the menu visible
-            d.classList.remove('show');
-            var t = d.querySelector('.dropdown-toggle');
-            if (t) t.setAttribute('aria-expanded', 'false');
+            // Leave a menu open while focus is inside it; focusout closes it later
+            if (d.contains(document.activeElement)) return;
+            closeMenu(d);
         });
     };
+    function closeMenu(d) {
+        d.classList.remove('show');
+        var t = d.querySelector('.dropdown-toggle');
+        if (t) t.setAttribute('aria-expanded', 'false');
+    }
+    document.querySelectorAll('.dropdown').forEach(function (d) {
+        d.addEventListener('focusout', function (e) {
+            if (hoverMq.matches && d.classList.contains('show') && !d.contains(e.relatedTarget)) closeMenu(d);
+        });
+    });
     if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
     else if (hoverMq.addListener) hoverMq.addListener(closeTapMenus);
 
