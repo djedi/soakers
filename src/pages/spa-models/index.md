@@ -19,69 +19,78 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
 
 <section class="pt-70 pb-70">
   <div class="container">
-    <div class="row">
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/island-spas/">Island Spas</a></h2>
-          <p>Artesian Island Spas with Essential, Luxury, and Elite trims. Pick your size, seats, and feature level.</p>
+    <h2 class="line-group__title">Artesian Spas</h2>
+    <div class="line-grid">
+      <a href="/spa-models/island-spas/" class="line-card">
+        {% image "/img/spa-models/island-spas/Bimini-Elite-500x500-1.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img" %}
+        <div class="line-card__body">
+          <h3 class="line-card__title">Island Spas</h3>
+          <span class="line-card__text">Artesian Island Spas with Essential, Luxury, and Elite trims. Pick your size, seats, and feature level.</span>
         </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/artesian-elite/">Artesian Elite</a></h2>
-          <p>Luxury hydrotherapy spas with the patented DIRECTFLOW Personal Control system.</p>
+      </a>
+      <a href="/spa-models/artesian-elite/" class="line-card">
+        {% image "/img/spa-models/artesian-elite/Artesian-Elite_Pelican-Bay_Model-Page.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img line-card__img--low" %}
+        <div class="line-card__body">
+          <h3 class="line-card__title">Artesian Elite</h3>
+          <span class="line-card__text">Luxury hydrotherapy spas with the patented DIRECTFLOW Personal Control system.</span>
         </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/south-seas-spas/">South Seas Spas</a></h2>
-          <p>Fifteen-plus models with multiple jet layouts at accessible price points.</p>
+      </a>
+      <a href="/spa-models/south-seas-spas/" class="line-card">
+        {% image "/img/spa-models/south-seas/Artesian-Spas_South-Seas_748L.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img" %}
+        <div class="line-card__body">
+          <h3 class="line-card__title">South Seas Spas</h3>
+          <span class="line-card__text">Fifteen-plus models with multiple jet layouts at accessible price points.</span>
         </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/garden-spas/">Garden Spas</a></h2>
-          <p>Compact, plug-and-play hot tubs for condos, townhomes, and tight spaces.</p>
+      </a>
+      <a href="/spa-models/garden-spas/" class="line-card">
+        {% image "/img/spa-models/garden-spas/Artesian-Spas_Garden-Spas_Iris.png", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img" %}
+        <div class="line-card__body">
+          <h3 class="line-card__title">Garden Spas</h3>
+          <span class="line-card__text">Compact, plug-and-play hot tubs for condos, townhomes, and tight spaces.</span>
         </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/swim-spas/">TidalFit Swim Spas</a></h2>
-          <p>A pool, hot tub, and aquatic gym in one — less space and maintenance than a full pool.</p>
+      </a>
+      <a href="/spa-models/swim-spas/" class="line-card">
+        {% image "/img/spa-models/swim-spas/DT-19-500X500-2.jpg", "", "(max-width: 575px) 100vw, (max-width: 991px) 50vw, 360px", [240, 480], "line-card__img" %}
+        <div class="line-card__body">
+          <h3 class="line-card__title">TidalFit Swim Spas</h3>
+          <span class="line-card__text">A pool, hot tub, and aquatic gym in one, with less space and maintenance than a full pool.</span>
         </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/nordic-luxury/">Nordic Luxury</a></h2>
-          <p>Affordable luxury with Nordic Star jets and No-Float loungers.</p>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/nordic-sport/">Nordic Sport</a></h2>
-          <p>Ergonomic seating and targeted jets built for stress and tension relief.</p>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/nordic-modern/">Nordic Modern</a></h2>
-          <p>Contemporary lines and compact footprints without giving up hydrotherapy.</p>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/nordic-classic/">Nordic Classic</a></h2>
-          <p>Round hot tubs with timeless design and barrier-free multi-level seating.</p>
-        </div>
-      </div>
-      <div class="col-lg-6 col-md-6 mb-4">
-        <div class="card border-0 shadow-sm h-100 p-4">
-          <h2 style="font-size: 22px;"><a href="/spa-models/nordic-all-in-110v/">Nordic ALL-IN-110V</a></h2>
-          <p>Plug-and-play Nordic hot tubs that use a standard household outlet.</p>
-        </div>
-      </div>
+      </a>
     </div>
-    <p class="text-center mt-3" style="color: #555;">
+    <h2 class="line-group__title">Nordic Hot Tubs</h2>
+    <div class="line-grid line-grid--text">
+      <a href="/spa-models/nordic-luxury/" class="line-card">
+        <div class="line-card__body">
+          <h3 class="line-card__title">Nordic Luxury</h3>
+          <span class="line-card__text">Affordable luxury with Nordic Star jets and No-Float loungers.</span>
+        </div>
+      </a>
+      <a href="/spa-models/nordic-sport/" class="line-card">
+        <div class="line-card__body">
+          <h3 class="line-card__title">Nordic Sport</h3>
+          <span class="line-card__text">Ergonomic seating and targeted jets built for stress and tension relief.</span>
+        </div>
+      </a>
+      <a href="/spa-models/nordic-modern/" class="line-card">
+        <div class="line-card__body">
+          <h3 class="line-card__title">Nordic Modern</h3>
+          <span class="line-card__text">Contemporary lines and compact footprints without giving up hydrotherapy.</span>
+        </div>
+      </a>
+      <a href="/spa-models/nordic-classic/" class="line-card">
+        <div class="line-card__body">
+          <h3 class="line-card__title">Nordic Classic</h3>
+          <span class="line-card__text">Round hot tubs with timeless design and barrier-free multi-level seating.</span>
+        </div>
+      </a>
+      <a href="/spa-models/nordic-all-in-110v/" class="line-card">
+        <div class="line-card__body">
+          <h3 class="line-card__title">Nordic ALL-IN-110V</h3>
+          <span class="line-card__text">Plug-and-play Nordic hot tubs that use a standard household outlet.</span>
+        </div>
+      </a>
+    </div>
+    <p class="text-center mt-4" style="color: #555;">
       Not sure where to start? <a href="/contact/">Visit the Midvale showroom</a> or browse our <a href="/faq/">hot tub FAQs</a>.
     </p>
   </div>
@@ -92,11 +101,12 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-10 guide-body">
-        <h2>Compare Every Line at a Glance</h2>
+        <h2 id="compare">Compare Every Line at a Glance</h2>
         <p>
           Two things narrow the choice fastest: how many people will soak, and what electrical service you have or are willing to add.
           Plug-and-play spas use a standard outlet. Full-size spas need a dedicated 240V circuit but heat much faster in a Utah winter.
         </p>
+        <div class="table-scroll" role="region" aria-label="Spa line comparison table" tabindex="0">
         <table>
           <thead>
             <tr><th>Line</th><th>Maker</th><th>Seats</th><th>Electrical</th><th>110V option?</th><th>Best for</th></tr>
@@ -114,6 +124,7 @@ pageFaqs: [{"q": "Which hot tubs plug into a regular outlet?", "a": "<a href=\"/
             <tr><td><a href="/spa-models/nordic-all-in-110v/">Nordic ALL-IN-110V</a></td><td>Nordic</td><td>2–6</td><td>110V plug-and-play</td><td>Yes</td><td>No electrical work, with Nordic Wrap and ozone standard</td></tr>
           </tbody>
         </table>
+        </div>
         <p>
           Go deeper with our guides: <a href="/guides/hot-tub-brands-compared/">Artesian, Nordic &amp; TidalFit compared</a>,
           <a href="/guides/110v-vs-240v-hot-tubs/">110V vs 240V hot tubs</a>, and

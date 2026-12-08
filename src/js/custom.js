@@ -49,6 +49,29 @@
         });
     });
 
+    // Entering desktop hover mode: drop any tap-opened menu state
+    var hoverMq = window.matchMedia('(hover: hover) and (min-width: 992px)');
+    var closeTapMenus = function (e) {
+        if (!e.matches) return;
+        document.querySelectorAll('.dropdown.show').forEach(function (d) {
+            // Leave a menu open while focus is inside it; focusout closes it later
+            if (d.contains(document.activeElement)) return;
+            closeMenu(d);
+        });
+    };
+    function closeMenu(d) {
+        d.classList.remove('show');
+        var t = d.querySelector('.dropdown-toggle');
+        if (t) t.setAttribute('aria-expanded', 'false');
+    }
+    document.querySelectorAll('.dropdown').forEach(function (d) {
+        d.addEventListener('focusout', function (e) {
+            if (hoverMq.matches && d.classList.contains('show') && !d.contains(e.relatedTarget)) closeMenu(d);
+        });
+    });
+    if (hoverMq.addEventListener) hoverMq.addEventListener('change', closeTapMenus);
+    else if (hoverMq.addListener) hoverMq.addListener(closeTapMenus);
+
     // --- Accordions (FAQ) ---
     document.querySelectorAll('.accordion-title').forEach(function (title) {
         title.addEventListener('click', function () {
@@ -136,6 +159,45 @@
     toTop.addEventListener('click', function () {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
+
+    // --- Showroom open/closed status (Mon-Sat 10 AM - 5 PM, Mountain Time) ---
+    // Static hours stay in the markup as the fallback; refreshed every minute
+    // and when the tab becomes visible so a long-open page never goes stale.
+    var statusEls = document.querySelectorAll('[data-open-status]');
+    function updateOpenStatus(now) {
+        try {
+            var parts = new Intl.DateTimeFormat('en-US', {
+                timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', hour12: false
+            }).formatToParts(new Date(now));
+            var day = '', hour = 0;
+            parts.forEach(function (p) {
+                if (p.type === 'weekday') day = p.value;
+                if (p.type === 'hour') hour = parseInt(p.value, 10) % 24;
+            });
+            var openDay = day !== 'Sun';
+            var msg;
+            if (openDay && hour >= 10 && hour < 17) msg = 'Open until 5 PM';
+            else if (openDay && hour < 10) msg = 'Opens 10 AM today';
+            else if (day === 'Sat' || day === 'Sun') msg = 'Opens Mon 10 AM';
+            else msg = 'Opens 10 AM tomorrow';
+            statusEls.forEach(function (el) { el.textContent = msg; });
+        } catch (e) { /* keep the static hours */ }
+    }
+    if (statusEls.length && window.Intl) {
+        // Re-check just after each wall-clock minute; the delay is recomputed
+        // every time so a throttled or late timer never drifts off schedule.
+        var statusTimer;
+        var scheduleStatus = function () {
+            clearTimeout(statusTimer);
+            var now = Date.now();
+            updateOpenStatus(now);
+            statusTimer = setTimeout(scheduleStatus, 60000 - (now % 60000) + 50);
+        };
+        scheduleStatus();
+        document.addEventListener('visibilitychange', function () {
+            if (!document.hidden) scheduleStatus();
+        });
+    }
 
     // --- Click-to-load Google Map ---
     document.querySelectorAll('.map-facade').forEach(function (facade) {

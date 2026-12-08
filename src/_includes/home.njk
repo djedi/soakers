@@ -12,16 +12,20 @@ layout: base.njk
   </div>
   <div class="container home-hero__inner">
     <div class="home-hero__copy">
-      <p class="eyebrow eyebrow--light">Family-owned since 2011 · Midvale, Utah</p>
       <h1>Hot tubs and swim spas for Salt Lake City homes</h1>
       <p class="home-hero__lede">
-        Sales, service, and honest advice from Harvey, Wendy, and family.
-        Come sit in the models at our Midvale showroom — no pressure, just the right tub for your backyard.
+        Sales, service, and honest advice from Harvey, Wendy, and family, in Midvale since 2011.
+        Come sit in the models at our showroom. No pressure, just the right tub for your backyard.
       </p>
       <div class="home-hero__actions">
         <a href="/spa-models/" class="btn-primary">Browse spa models</a>
         <a href="tel:+18018387727" class="btn-ghost"><i class="fas fa-phone-alt" aria-hidden="true"></i>&nbsp;801-838-SPAS</a>
       </div>
+      <p class="home-hero__visit">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        6905 S State St, Midvale ·
+        <a href="https://www.google.com/maps/place/Soakers/@40.6253922,-111.8898613,16z" target="_blank" rel="noopener noreferrer">Get directions</a>
+      </p>
     </div>
   </div>
 </section>
@@ -43,7 +47,7 @@ layout: base.njk
       </li>
       <li>
         <strong>Mon–Sat</strong>
-        <span>Showroom open 10–5</span>
+        <span data-open-status>Showroom open 10–5</span>
       </li>
     </ul>
   </div>
@@ -52,9 +56,8 @@ layout: base.njk
 <section class="home-section">
   <div class="container">
     <div class="section-title text-center">
-      <span>Shop &amp; service</span>
-      <h2>Everything for your backyard soak</h2>
-      <p>From your first test soak to the repair call ten years later, one local family has you covered.</p>
+      <h2>Sit in it on State Street before you buy it</h2>
+      <p>From your first test soak to every repair call after, one local family has you covered.</p>
     </div>
 
     <div class="category-grid">
@@ -62,7 +65,7 @@ layout: base.njk
         {% image "/img/gallery/pergola-install.jpg", "", "(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 270px", [360, 540, 720], "category-card__img" %}
         <span class="category-card__body">
           <span class="category-card__title">Hot tubs</span>
-          <span class="category-card__text">Artesian, Nordic, Island, South Seas and Garden Spas — 110V plug-and-play to 8-seat flagships.</span>
+          <span class="category-card__text">Artesian (Island Spas &amp; Elite), Nordic, South Seas and Garden Spas, from 110V plug-and-play to 9-seat flagships.</span>
           <span class="category-card__link">See hot tubs <i class="fas fa-chevron-right" aria-hidden="true"></i></span>
         </span>
       </a>
@@ -83,10 +86,10 @@ layout: base.njk
         </span>
       </a>
       <a href="/services/" class="category-card">
-        {% image "/img/gallery/storefront1.jpg", "", "(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 270px", [360, 540, 720], "category-card__img" %}
+        {% image "/img/gallery/store-interior.jpg", "", "(max-width: 767px) 100vw, (max-width: 1199px) 50vw, 270px", [360, 540, 720], "category-card__img" %}
         <span class="category-card__body">
           <span class="category-card__title">Service &amp; repair</span>
-          <span class="category-card__text">We fix what we sell — and hot tubs we didn't. Repairs, maintenance, and parts.</span>
+          <span class="category-card__text">Tub down? We fix every brand, not just the ones we sell. Repairs, maintenance, parts and chemicals.</span>
           <span class="category-card__link">See services <i class="fas fa-chevron-right" aria-hidden="true"></i></span>
         </span>
       </a>
@@ -94,17 +97,46 @@ layout: base.njk
   </div>
 </section>
 
-<section class="home-section home-section--muted">
+<section class="home-section home-section--muted" aria-labelledby="buyer-questions">
+  <div class="container">
+    <div class="section-title text-center">
+      <h2 id="buyer-questions">Three questions every Utah buyer asks</h2>
+      <p>Straight answers before you visit. The guides go deeper.</p>
+    </div>
+    <div class="answers">
+      <div class="answer">
+        <h3>Will it run on my power?</h3>
+        <p>Garden Spas, the Nordic ALL-IN-110V and the South Seas 519P plug into a standard 120V outlet on its own circuit. Nordic Modern and most Nordic Classic models start on 110V and convert to 220V later. Most full-size spas need a dedicated 240V circuit.</p>
+        <a href="/guides/110v-vs-240v-hot-tubs/">110V vs 240V guide <i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="answer">
+        <h3>Does it work in January?</h3>
+        <p>Every spa we carry runs year-round if it stays full, running and covered. A 240V spa recovers heat much faster after a long soak than a plug-and-play model, and better insulation helps on the coldest nights.</p>
+        <a href="/guides/hot-tub-utah-winter/">Utah winter guide <i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+      </div>
+      <div class="answer">
+        <h3>What will it cost?</h3>
+        <p>It depends on the line, size and options. Our cost guide lays out typical Utah ranges, we'll quote current prices on any model, and financing is available through Mountain America Credit Union.</p>
+        <a href="/guides/hot-tub-cost-utah/">Hot tub cost guide <i class="fas fa-chevron-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <p class="answers__more">
+      Comparing lines? Our <a href="/spa-models/#compare">comparison table</a> lines up seating and electrical options for every product line we carry.
+    </p>
+  </div>
+</section>
+
+<section class="home-section">
   <div class="container">
     <div class="split">
       <div class="split__copy">
-        <p class="eyebrow">Why choose us</p>
-        <h2>Your neighborhood hot tub experts</h2>
+        <h2>You talk to the owners</h2>
         <p class="split__lede">
-          Family-owned and operated in Midvale. We don't just sell hot tubs — we deliver them, set them up, and keep them running.
+          Harvey, Wendy and family have run Soakers since 2011. We deliver your spa, set it up, and keep it running.
         </p>
         <div class="brand-list" aria-label="Authorized brands">
-          <a href="/spa-models/island-spas/">Artesian Spas</a>
+          <a href="/spa-models/island-spas/">Island Spas</a>
+          <a href="/spa-models/artesian-elite/">Artesian Elite</a>
           <a href="/spa-models/nordic-luxury/">Nordic Hot Tubs</a>
           <a href="/spa-models/swim-spas/">TidalFit</a>
           <a href="/spa-models/south-seas-spas/">South Seas</a>
@@ -114,24 +146,14 @@ layout: base.njk
       </div>
       <div class="feature-grid">
         <div class="feature-card">
-          <i class="fas fa-users" aria-hidden="true"></i>
-          <h3>Family owned</h3>
-          <p>Harvey, Wendy, and family have been helping Utahns find their perfect spa since 2011.</p>
-        </div>
-        <div class="feature-card">
           <i class="fas fa-wrench" aria-hidden="true"></i>
-          <h3>Sales &amp; service</h3>
-          <p>We service what we sell — and hot tubs we didn't. <a href="/services/">Repairs, maintenance, and parts</a>.</p>
-        </div>
-        <div class="feature-card">
-          <i class="fas fa-star" aria-hidden="true"></i>
-          <h3>{{ reviews.rating }} on Google</h3>
-          <p>{{ reviews.count }} reviews and counting. Read what our customers say below.</p>
+          <h3>Service for any brand</h3>
+          <p>Repairs, maintenance and parts for the spas we sell and the ones we didn't. <a href="/services/">See services</a>.</p>
         </div>
         <div class="feature-card">
           <i class="fas fa-dollar-sign" aria-hidden="true"></i>
           <h3>Financing available</h3>
-          <p>Affordable monthly payments through Mountain America Credit Union. <a href="/financing/">Apply in-store or online</a>.</p>
+          <p>Monthly payments through Mountain America Credit Union. <a href="/financing/">Apply in-store or online</a>.</p>
         </div>
       </div>
     </div>
@@ -141,7 +163,6 @@ layout: base.njk
 <section class="home-section home-section--dark">
   <div class="container">
     <div class="section-title section-title--light text-center">
-      <span>How it works</span>
       <h2>From test soak to first soak</h2>
     </div>
     <ol class="steps">
@@ -153,7 +174,7 @@ layout: base.njk
       <li class="steps__item">
         <i class="fas fa-handshake" aria-hidden="true"></i>
         <h3>Pick your fit</h3>
-        <p>We'll talk seating, jets, power, and budget — then help with <a href="/financing/">financing</a> if you need it.</p>
+        <p>We'll talk seating, jets, power, and budget, then help with <a href="/financing/">financing</a> if you need it.</p>
       </li>
       <li class="steps__item">
         <i class="fas fa-truck" aria-hidden="true"></i>
@@ -172,30 +193,24 @@ layout: base.njk
 <section class="home-section">
   <div class="container">
     <div class="section-title text-center">
-      <span>Gallery</span>
-      <h2>Our showroom &amp; installations</h2>
-      <p>See our store and some of the beautiful hot tub installations by our customers.</p>
+      <h2>Customer spas around the valley</h2>
+      <p>Customer installs, plus a look inside the showroom.</p>
     </div>
 
     <div class="bento">
       <div class="gallery-view bento__item bento__item--wide">
-        <a href="/img/gallery/deck-install.jpg">
-          {% image "/img/gallery/deck-install.jpg", "Hot tub built into deck", "(max-width: 767px) 100vw, (max-width: 1199px) 64vw, 740px", [480, 740, 1100], "gallery-img" %}
-        </a>
-      </div>
-      <div class="gallery-view bento__item">
-        <a href="/img/gallery/store-interior.jpg">
-          {% image "/img/gallery/store-interior.jpg", "Inside the Soakers showroom", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
+        <a href="/img/gallery/gazebo-spa.jpg">
+          {% image "/img/gallery/gazebo-spa.jpg", "Open hot tub under a wooden gazebo", "(max-width: 767px) 100vw, (max-width: 1199px) 64vw, 740px", [480, 740, 1100], "gallery-img" %}
         </a>
       </div>
       <div class="gallery-view bento__item">
         <a href="/img/gallery/nordic-snow.jpg">
-          {% image "/img/gallery/nordic-snow.jpg", "Nordic hot tub in the snow", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
+          {% image "/img/gallery/nordic-snow.jpg", "Round Nordic hot tub uncovered in the snow", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
         </a>
       </div>
       <div class="gallery-view bento__item">
-        <a href="/img/gallery/umbrella-spa.jpg">
-          {% image "/img/gallery/umbrella-spa.jpg", "Hot tub with umbrella accessory", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
+        <a href="/img/gallery/mountain-view.jpg">
+          {% image "/img/gallery/mountain-view.jpg", "Hot tub with steps and a valley view", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
         </a>
       </div>
       <div class="gallery-view bento__item">
@@ -203,14 +218,9 @@ layout: base.njk
           {% image "/img/gallery/stone-surround.jpg", "Hot tub with stone surround on deck", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
         </a>
       </div>
-      <div class="gallery-view bento__item bento__item--wide">
-        <a href="/img/gallery/gazebo-spa.jpg">
-          {% image "/img/gallery/gazebo-spa.jpg", "Hot tub under wooden gazebo", "(max-width: 767px) 100vw, (max-width: 1199px) 64vw, 740px", [480, 740, 1100], "gallery-img" %}
-        </a>
-      </div>
       <div class="gallery-view bento__item">
-        <a href="/img/gallery/storefront-clean.jpg">
-          {% image "/img/gallery/storefront-clean.jpg", "Soakers storefront in Midvale, Utah", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
+        <a href="/img/gallery/store-interior.jpg">
+          {% image "/img/gallery/store-interior.jpg", "Inside the Soakers showroom", "(max-width: 767px) 100vw, (max-width: 1199px) 31vw, 360px", [360, 540, 720], "gallery-img" %}
         </a>
       </div>
     </div>
@@ -221,9 +231,9 @@ layout: base.njk
 
 <section class="site-cta">
   <div class="container">
-    <h2>Ready to find your perfect hot tub?</h2>
+    <h2>Come sit in a few before you decide</h2>
     <p>
-      Visit our showroom in Midvale or give us a call. No pressure — just friendly, honest advice from people who love what they do.
+      Our Midvale showroom is open Monday through Saturday, 10 to 5. Bring a swimsuit, or just call with your questions.
     </p>
     <div class="site-cta__actions">
       <a href="tel:+18018387727" class="btn-on-accent">Call 801-838-SPAS</a>
