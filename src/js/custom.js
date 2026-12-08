@@ -137,6 +137,28 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
+    // --- Showroom open/closed status (Mon-Sat 10 AM - 5 PM, Mountain Time) ---
+    var statusEls = document.querySelectorAll('[data-open-status]');
+    if (statusEls.length && window.Intl) {
+        try {
+            var parts = new Intl.DateTimeFormat('en-US', {
+                timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', hour12: false
+            }).formatToParts(new Date());
+            var day = '', hour = 0;
+            parts.forEach(function (p) {
+                if (p.type === 'weekday') day = p.value;
+                if (p.type === 'hour') hour = parseInt(p.value, 10) % 24;
+            });
+            var openDay = day !== 'Sun';
+            var msg;
+            if (openDay && hour >= 10 && hour < 17) msg = 'Open now until 5 PM';
+            else if (openDay && hour < 10) msg = 'Closed now, opens today at 10 AM';
+            else if (day === 'Sat' || day === 'Sun') msg = 'Closed now, opens Monday at 10 AM';
+            else msg = 'Closed now, opens tomorrow at 10 AM';
+            statusEls.forEach(function (el) { el.textContent = msg; });
+        } catch (e) { /* keep the static hours */ }
+    }
+
     // --- Click-to-load Google Map ---
     document.querySelectorAll('.map-facade').forEach(function (facade) {
         facade.addEventListener('click', function (e) {

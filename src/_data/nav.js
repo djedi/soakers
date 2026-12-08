@@ -56,44 +56,14 @@ module.exports = {
 			name: "Features",
 			href: "#",
 			pages: [
-				{
-					name: "Health & Wellness",
-					href: "/health-wellness/",
-				},
-				{
-					name: "Hydrotherapy Jets",
-					href: "/hydrotherapy-jets/",
-				},
-				{
-					name: "Water Features",
-					href: "/water-features/",
-				},
-				{
-					name: "LED Lighting",
-					href: "/led-lighting/",
-				},
-				{
-					name: "Stereo Systems",
-					href: "/stereo-systems/",
-				},
-			],
-		},
-		{
-			name: "Accessories",
-			href: "#",
-			pages: [
-				{
-					name: "Covana",
-					href: "/covana/",
-				},
-				{
-					name: "Covers",
-					href: "/covers/",
-				},
-				{
-					name: "Steps",
-					href: "/steps/",
-				},
+				{ name: "Health & Wellness", href: "/health-wellness/" },
+				{ name: "Hydrotherapy Jets", href: "/hydrotherapy-jets/" },
+				{ name: "Water Features", href: "/water-features/" },
+				{ name: "LED Lighting", href: "/led-lighting/" },
+				{ name: "Stereo Systems", href: "/stereo-systems/" },
+				{ name: "Covana Automated Covers", href: "/covana/" },
+				{ name: "Covers & Lifters", href: "/covers/" },
+				{ name: "Steps", href: "/steps/" },
 			],
 		},
 		{
