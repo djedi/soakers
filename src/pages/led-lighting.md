@@ -64,7 +64,7 @@ permalink: /led-lighting/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/led-lighting/elite-lighting-island.webp", "Island Elite Lighting", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -76,7 +76,7 @@ permalink: /led-lighting/
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
         <video aria-describedby="kick-rail-led-desc" class="img-fluid rounded shadow" src="/img/led-lighting/kick-rail-led.mp4" poster="/img/led-lighting/kick-rail-led-poster.jpg" width="600" height="375" controls muted loop playsinline preload="none" aria-label="Kick Rail LED"></video>
-        <p class="content-note mt-2" id="kick-rail-led-desc">Video: the light strip beneath the cabinet shifts from cyan to green.</p>
+        <p class="content-note mt-2" id="kick-rail-led-desc">Video: the light strip beneath the cabinet cycles through colors, including cyan, green, orange, pink and red.</p>
       </div>
       <div class="col-lg-6 mb-4">
         <h2>Kick Rail LED</h2>
@@ -108,7 +108,7 @@ permalink: /led-lighting/
         </ul>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/dynabrite.jpg", "DynaBrite LED lighting with BellagioFalls", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/dynabrite.jpg", "DynaBrite LED lighting with BellagioFalls", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>
@@ -119,7 +119,7 @@ permalink: /led-lighting/
   <div class="container pt-70">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/dynastar.jpg", "DynaStar LED", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/dynastar.jpg", "DynaStar LED", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
       <div class="col-lg-6 mb-4">
         <h2>DynaStar&trade; LED</h2>
@@ -148,7 +148,7 @@ permalink: /led-lighting/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/led-lighting/multicolor-led.jpg", "10 Multicolor LED", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/led-lighting/multicolor-led.jpg", "10 Multicolor LED", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
       </div>
     </div>
   </div>

@@ -28,7 +28,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/steps/steps-hero.jpg", "Hot tub with steps", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/steps/steps-hero.jpg", "Hot tub with steps", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>
@@ -44,7 +44,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
     <div class="row text-center">
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-mocha.jpg", "Monarch Elite Steps in Mocha", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-mocha.jpg", "Monarch Elite Steps in Mocha", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Mocha</h3>
           </div>
@@ -52,7 +52,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-smoke.jpg", "Monarch Elite Steps in Smoke", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-smoke.jpg", "Monarch Elite Steps in Smoke", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Smoke</h3>
           </div>
@@ -60,7 +60,7 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
       </div>
       <div class="col-lg-4 col-md-6 mb-4">
         <div class="card border-0 shadow-sm h-100">
-          {% image "/img/steps/monarch-noir.jpg", "Monarch Elite Steps in Noir", "(max-width: 767px) 100vw, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 800, 1100], "card-img-top" %}
+          {% image "/img/steps/monarch-noir.jpg", "Monarch Elite Steps in Noir", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 330px, (max-width: 1199px) 290px, 350px", [400, 500, 800, 1100], "card-img-top" %}
           <div class="card-body">
             <h3 class="content-accent">Noir</h3>
           </div>
@@ -75,12 +75,12 @@ pageFaqs: [{"q": "Do I need steps for my hot tub?", "a": "For most spas, yes. Fu
   <div class="container">
     <div class="row align-items-center">
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/steps/modular-black.png", "Modular Step in Black", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/steps/modular-black.png", "Modular Step in Black", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
         <h2 class="content-card-title content-accent mt-3">Modular Step</h2>
         <p class="content-note">Available for all lines &middot; Black</p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/steps/5-steps.jpg", "5-Steps for TidalFit", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow" %}
+        {% image "/img/steps/5-steps.jpg", "5-Steps for TidalFit", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow" %}
         <h2 class="content-card-title content-accent mt-3">5-Steps</h2>
         <p class="content-note">Available for TidalFit &middot; Black</p>
       </div>

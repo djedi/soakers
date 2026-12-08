@@ -29,7 +29,7 @@ permalink: /stereo-systems/
         </p>
       </div>
       <div class="col-lg-6 mb-4 text-center">
-        {% image "/img/stereo-systems/stereo-hero.png", "Hot tub stereo and speaker", "(max-width: 991px) 100vw, 540px", [400, 800, 1100], "img-fluid rounded shadow", "eager" %}
+        {% image "/img/stereo-systems/stereo-hero.png", "Hot tub stereo and speaker", "(max-width: 575px) calc(100vw - 30px), (max-width: 767px) 510px, (max-width: 991px) 690px, (max-width: 1199px) 450px, 540px", [400, 500, 800, 1100], "img-fluid rounded shadow", "eager" %}
       </div>
     </div>
   </div>

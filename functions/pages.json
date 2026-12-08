@@ -75,23 +75,8 @@
 	},
 
 	{
-   "title":"About Our Midvale Hot&nbsp;Tub&nbsp;Dealership",
-   "slug":"about-our-midvale-hot-tub-dealership"
-	},
-
-	{
    "title":"Contact Us & Request&nbsp;a&nbsp;Quote",
    "slug":"contact-us-and-request-a-quote"
-	},
-
-	{
-   "title":"Covana Automated&nbsp;Spa&nbsp;Covers",
-   "slug":"covana-automated-spa-covers"
-	},
-
-	{
-   "title":"Protective Hot&nbsp;Tub&nbsp;Covers",
-   "slug":"protective-hot-tub-covers"
 	},
 
 	{
@@ -170,16 +155,6 @@
 	},
 
 	{
-   "title":"Hot Tub&nbsp;Stereo&nbsp;Systems",
-   "slug":"hot-tub-stereo-systems"
-	},
-
-	{
-   "title":"Hot Tub&nbsp;Water&nbsp;Features",
-   "slug":"hot-tub-water-features"
-	},
-
-	{
    "title":"Terms&nbsp;and&nbsp;Conditions",
    "slug":"terms-and-conditions"
 	},
@@ -187,6 +162,21 @@
 	{
    "title":"Hot Tub FAQs for&nbsp;Utah&nbsp;Buyers",
    "slug":"hot-tub-faqs-for-utah-buyers"
+	},
+
+	{
+   "title":"About Our Midvale Hot&nbsp;Tub&nbsp;Dealership",
+   "slug":"about-our-midvale-hot-tub-dealership"
+	},
+
+	{
+   "title":"Covana Automated&nbsp;Spa&nbsp;Covers",
+   "slug":"covana-automated-spa-covers"
+	},
+
+	{
+   "title":"Protective Hot&nbsp;Tub&nbsp;Covers",
+   "slug":"protective-hot-tub-covers"
 	},
 
 	{
@@ -200,12 +190,22 @@
 	},
 
 	{
+   "title":"Hot Tub Repair & Service in Salt&nbsp;Lake&nbsp;City",
+   "slug":"hot-tub-repair-and-service-in-salt-lake-city"
+	},
+
+	{
    "title":"Hot Tub Steps: Safety&nbsp;&&nbsp;Style",
    "slug":"hot-tub-steps-safety-and-style"
 	},
 
 	{
-   "title":"Hot Tub Repair & Service in Salt&nbsp;Lake&nbsp;City",
-   "slug":"hot-tub-repair-and-service-in-salt-lake-city"
+   "title":"Hot Tub&nbsp;Stereo&nbsp;Systems",
+   "slug":"hot-tub-stereo-systems"
+	},
+
+	{
+   "title":"Hot Tub&nbsp;Water&nbsp;Features",
+   "slug":"hot-tub-water-features"
 	}
 ]
